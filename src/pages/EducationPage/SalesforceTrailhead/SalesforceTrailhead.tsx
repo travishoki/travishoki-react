@@ -5,6 +5,7 @@ import classNames from 'classnames';
 import { ExternalLink } from '~components/ExternalLink/ExternalLink';
 import ImgRanger from '~images/education/ranger.png';
 
+import { TRAILBLAZER_PROFILE_URL } from '../EducationPage.const';
 import { SalesforceIcon } from '../SalesforceIcon/SalesforceIcon';
 
 import styles from './SalesforceTrailhead.module.scss';
@@ -20,10 +21,7 @@ export const SalesforceTrailhead = () => (
 			<div className={styles.earned}>
 				<h2>Salesforce&apos;s Ranger Status</h2>
 				<p>Earned July 25, 2024</p>
-				<ExternalLink
-					href="https://www.salesforce.com/trailblazer/nyzvvx5htc3badv2b1"
-					title="Trailblazer"
-				>
+				<ExternalLink href={TRAILBLAZER_PROFILE_URL} title="Trailblazer">
 					<SalesforceIcon />
 					View my profile
 				</ExternalLink>
