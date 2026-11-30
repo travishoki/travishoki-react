@@ -1,0 +1,39 @@
+@use 'styles' as *;
+
+$badge-size: 120px;
+$image-size: 100px;
+
+.badge {
+	flex-shrink: 0;
+	width: $badge-size;
+}
+
+.tooltipAnchor {
+	display: block;
+}
+
+.badgeLink {
+	align-items: center;
+	color: inherit;
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	text-decoration: none;
+
+	&:hover,
+	&:focus-visible {
+		text-decoration: underline;
+	}
+}
+
+.badgeImage {
+	height: $image-size;
+	width: $image-size;
+}
+
+.badgeTitle {
+	font-size: 12px;
+	font-weight: bold;
+	line-height: 15px;
+	margin-top: 8px;
+}

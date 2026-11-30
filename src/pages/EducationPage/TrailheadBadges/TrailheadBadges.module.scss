@@ -1,9 +1,10 @@
 @use 'styles' as *;
 
-$badge-size: 120px;
-$image-size: 100px;
-$popover-width: 220px;
-$popover-width-phone: 160px;
+// Matches the "Salesforce's Ranger Status" heading in the section above,
+// which overrides the global 25px/30px section heading size.
+.heading {
+	font-size: 24px;
+}
 
 .badgeList {
 	display: flex;
@@ -13,77 +14,15 @@ $popover-width-phone: 160px;
 	list-style: none;
 	margin: 0;
 	padding: 0;
-}
 
-.badge {
-	position: relative;
-	width: $badge-size;
-}
-
-.badgeLink {
-	align-items: center;
-	color: inherit;
-	display: flex;
-	flex-direction: column;
-	text-align: center;
-	text-decoration: none;
-
-	&:hover,
-	&:focus-visible {
-		text-decoration: underline;
-	}
-}
-
-.badgeImage {
-	height: $image-size;
-	width: $image-size;
-}
-
-.badgeTitle {
-	font-size: 12px;
-	font-weight: bold;
-	line-height: 15px;
-	margin-top: 8px;
-}
-
-// Hover/focus popover holding the module description. The badge itself stays
-// a plain link, so the description never joins the link's accessible name.
-.popover {
-	background: rgba(0, 0, 0, 0.85);
-	border-radius: 4px;
-	color: $white;
-	font-size: 12px;
-	left: 50%;
-	line-height: 16px;
-	opacity: 0;
-	padding: 8px 10px;
-	pointer-events: none;
-	position: absolute;
-	top: calc(100% + 6px);
-	transform: translateX(-50%);
-	transition: opacity 0.2s ease-in-out;
-	width: $popover-width;
-	z-index: $z-index-tool-tip;
-
-	// Narrower on phones so a popover under an edge badge still fits on screen.
+	// On phones the row stays on one line and scrolls sideways rather than
+	// stacking. The badges pass `hideOnPhone` to their tooltip so nothing is
+	// left overflowing this scroll container.
 	@include phone-down {
-		width: $popover-width-phone;
+		flex-wrap: nowrap;
+		justify-content: flex-start;
+		overflow-x: auto;
 	}
-
-	&::before {
-		border: 5px solid transparent;
-		border-bottom-color: rgba(0, 0, 0, 0.85);
-		bottom: 100%;
-		content: '';
-		left: 50%;
-		position: absolute;
-		transform: translateX(-50%);
-	}
-}
-
-.badge:hover .popover,
-.badge:focus-within .popover {
-	opacity: 1;
 }
 
 .seeMore {
