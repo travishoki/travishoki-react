@@ -1,0 +1,60 @@
+@use 'styles' as *;
+
+$bubble-background: rgba(0, 0, 0, 0.85);
+$multiline-width: 220px;
+$multiline-width-phone: 160px;
+
+.tooltipAnchor {
+	display: inline-block;
+	position: relative;
+}
+
+.tooltip {
+	background: $bubble-background;
+	border-radius: 4px;
+	color: $white;
+	font-size: 12px;
+	left: 50%;
+	opacity: 0;
+	padding: 4px 8px;
+	pointer-events: none;
+	position: absolute;
+	top: calc(100% + 6px);
+	transform: translateX(-50%);
+	transition: opacity 0.2s ease-in-out;
+	white-space: nowrap;
+	z-index: $z-index-tool-tip;
+
+	&::before {
+		border: 5px solid transparent;
+		border-bottom-color: $bubble-background;
+		bottom: 100%;
+		content: '';
+		left: 50%;
+		position: absolute;
+		transform: translateX(-50%);
+	}
+}
+
+.multiline {
+	line-height: 16px;
+	padding: 8px 10px;
+	white-space: normal;
+	width: $multiline-width;
+
+	// Narrower on phones so a bubble under an edge item still fits on screen.
+	@include phone-down {
+		width: $multiline-width-phone;
+	}
+}
+
+.hideOnPhone {
+	@include phone-down {
+		display: none;
+	}
+}
+
+.tooltipAnchor:hover .tooltip,
+.tooltipAnchor:focus-within .tooltip {
+	opacity: 1;
+}

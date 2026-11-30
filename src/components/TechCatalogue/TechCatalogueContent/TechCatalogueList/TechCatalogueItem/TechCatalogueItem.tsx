@@ -3,6 +3,8 @@ import React from 'react';
 import classNames from 'classnames';
 import { motion } from 'motion/react';
 
+import { Tooltip } from '~components/Tooltip/Tooltip';
+
 import { TechCatalogueIcon } from './TechCatalogueIcon/TechCatalogueIcon';
 import {
 	LEVEL,
@@ -35,37 +37,41 @@ export const TechCatalogueItem = ({
 		// scaling (which would distort the fixed-size icon).
 		<motion.li
 			className={styles.techCatalogueItem}
-			data-tooltip={expanded ? undefined : label}
 			layout="position"
 			transition={TRANSITION}
 		>
-			<TechCatalogueIcon
-				alt={`${label} Logo Icon`}
-				legacy={legacy}
-				src={image}
-			/>
+			<Tooltip
+				className={styles.tooltipAnchor}
+				text={expanded ? undefined : label}
+			>
+				<TechCatalogueIcon
+					alt={`${label} Logo Icon`}
+					legacy={legacy}
+					src={image}
+				/>
 
-			{expanded && (
-				<div className={styles.labelContainer}>
-					<p
-						className={classNames(styles.label, {
-							[styles.crossedOut]: legacy,
-						})}
-					>
-						{label}
-					</p>
-					{level && (
-						<span
-							className={classNames(
-								styles.levelPill,
-								LEVEL_INFO[level].className,
-							)}
+				{expanded && (
+					<div className={styles.labelContainer}>
+						<p
+							className={classNames(styles.label, {
+								[styles.crossedOut]: legacy,
+							})}
 						>
-							{LEVEL_INFO[level].label}
-						</span>
-					)}
-				</div>
-			)}
+							{label}
+						</p>
+						{level && (
+							<span
+								className={classNames(
+									styles.levelPill,
+									LEVEL_INFO[level].className,
+								)}
+							>
+								{LEVEL_INFO[level].label}
+							</span>
+						)}
+					</div>
+				)}
+			</Tooltip>
 		</motion.li>
 	);
 };
