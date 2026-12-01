@@ -24,8 +24,8 @@ export default defineConfig({
 		preprocessorOptions: {
 			scss: {
 				loadPaths: [
-					path.resolve(__dirname, 'src'),
-					path.resolve(__dirname, 'node_modules'),
+					path.resolve(import.meta.dirname, 'src'),
+					path.resolve(import.meta.dirname, 'node_modules'),
 				],
 			},
 		},
@@ -33,15 +33,15 @@ export default defineConfig({
 	plugins: [react()],
 	resolve: {
 		alias: {
-			src: path.resolve(__dirname, 'src'),
-			'~animations': path.resolve(__dirname, 'src/animations'),
-			'~components': path.resolve(__dirname, 'src/components'),
-			'~const': path.resolve(__dirname, 'src/const'),
-			'~helpers': path.resolve(__dirname, 'src/helpers'),
-			'~hooks': path.resolve(__dirname, 'src/hooks'),
-			'~images': path.resolve(__dirname, 'src/images'),
-			'~svg': path.resolve(__dirname, 'src/svg'),
-			'~types': path.resolve(__dirname, 'src/types'),
+			src: path.resolve(import.meta.dirname, 'src'),
+			'~animations': path.resolve(import.meta.dirname, 'src/animations'),
+			'~components': path.resolve(import.meta.dirname, 'src/components'),
+			'~const': path.resolve(import.meta.dirname, 'src/const'),
+			'~helpers': path.resolve(import.meta.dirname, 'src/helpers'),
+			'~hooks': path.resolve(import.meta.dirname, 'src/hooks'),
+			'~images': path.resolve(import.meta.dirname, 'src/images'),
+			'~svg': path.resolve(import.meta.dirname, 'src/svg'),
+			'~types': path.resolve(import.meta.dirname, 'src/types'),
 		},
 	},
 	server: {

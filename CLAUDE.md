@@ -90,7 +90,7 @@ icu4c dylib) and Jest 30 fails the whole run rather than falling back. Do not re
   - The `$z-index-*` scale.
   - Placeholders.
   - Resolution of the bare `styles` specifier works because `src` is on the Sass load
-    path, set in `vite.config.ts` and mirrored for Jest by stubbing SCSS entirely.
+    path, set in `vite.config.mts` and mirrored for Jest by stubbing SCSS entirely.
 
 Two rules that apply to both layers:
 
@@ -102,7 +102,7 @@ Two rules that apply to both layers:
 `~images`, `~svg`, `~types`, plus a bare `src`. They are declared in four places that
 must stay in sync, and currently do not:
 
-- `vite.config.ts` (`resolve.alias`) has all eight, plus `src`.
+- `vite.config.mts` (`resolve.alias`) has all eight, plus `src`.
 - `tsconfig.json` (`paths`) has all eight. No `src`.
 - `jest.config.ts` (`moduleNameMapper`) is missing `~types` and `src`.
 - `eslint.config.js` (`settings.import/resolver.alias`) is missing `~types` and `src`.
