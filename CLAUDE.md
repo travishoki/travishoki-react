@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## What this is
+## What This Is
 
 Travis Hoki's resume/portfolio site at [travishoki.com](https://travishoki.com/): a
 static React 19 + TypeScript SPA built with Vite. There is no backend, no API, and no
@@ -115,7 +115,7 @@ Consequences:
 - A bare `src` import works only in Vite. Nothing uses it; prefer the `~` aliases.
 - If you lean on `~types`, add it to the Jest and ESLint maps first.
 
-## Code conventions
+## Code Conventions
 
 These are enforced and will fail `yarn lint` or the pre-commit hook, and several are
 unusual enough to trip you up:
@@ -173,7 +173,7 @@ and asset imports are stubbed by `testing/fileMock.ts`.
 `@storybook/addon-vitest` with a real Chromium via Playwright. It is not a second unit
 test runner, and `yarn test` does not touch it.
 
-## Git hooks
+## Git Hooks
 
 - `pre-commit`: `lint-staged`. `eslint --cache --fix` on staged `js,ts,tsx`;
   `stylelint --fix` then `prettier --write` on staged `css,scss`.
@@ -202,13 +202,13 @@ into `public/` under the stable undated names `travis-hoki-resume.{pdf,docx}` th
 See `job-applications/README.md` for the full workflow, including per-application
 tailoring. It is thorough; read it before touching anything in there.
 
-## Content writing
+## Content Writing
 
 Site copy, resume content, and cover letters must not contain em dashes (U+2014). Recast
 with a comma, colon, or parentheses, or use a spaced en dash for label separators. En
 dashes in date ranges are the established style and are fine.
 
-## Odds and ends
+## Odds and Ends
 
 - `.env.development` and `.env.production` define `REACT_APP_SITE_URL`, a leftover from
   the Create React App era. Nothing reads it, and the `REACT_APP_` prefix would not be
