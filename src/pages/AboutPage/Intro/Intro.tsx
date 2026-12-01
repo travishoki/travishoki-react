@@ -25,9 +25,9 @@ export const Intro = () => (
 					<AboutImage item={image} />
 				</div>
 				<p className={classNames('indent m-0', styles.text)}>
-					When I&apos;m not staring at a code editor or building things for the
-					web, here is a look at what keeps me busy. This is what I love doing,
-					and who I am outside of work.
+					When I&apos;m not staring at a code editor or building nerdy things,
+					here is a look at what keeps me busy. This is what I love doing, and
+					who I am outside of work.
 				</p>
 			</div>
 		</div>
