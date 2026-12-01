@@ -14,6 +14,7 @@ export const TrailheadBadges = () => (
 			<h2 className={styles.heading}>
 				Completed Salesforce&apos;s Trailhead Badges
 			</h2>
+			<p className={styles.dates}>Mar - July 2024</p>
 			<ul className={styles.badgeList}>
 				{TRAILHEAD_BADGES.map((badge) => (
 					<TrailheadBadge key={badge.moduleId} badge={badge} />

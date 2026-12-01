@@ -4,7 +4,14 @@
 // which overrides the global 25px/30px section heading size.
 .heading {
 	font-size: 24px;
-	margin-bottom: 10px;
+	// Tight, because the date line below carries the rest of the gap.
+	margin-bottom: 4px;
+}
+
+.dates {
+	font-size: 14px;
+	margin: 0 0 10px;
+	text-align: center;
 }
 
 .badgeList {
