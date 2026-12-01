@@ -11,6 +11,7 @@
 		"strict": true,
 		"target": "ESNext",
 		"typeRoots": ["node_modules/@types", "src/types"],
+		"types": ["jest"],
 		"paths": {
 			"~animations/*": ["./src/animations/*"],
 			"~components/*": ["./src/components/*"],
