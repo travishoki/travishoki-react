@@ -54,7 +54,7 @@ RESUME_PDFS=("$OUT_DIR"/travis-hoki-resume-*.pdf)
 shopt -u nullglob
 if [ "${#RESUME_PDFS[@]}" -eq 1 ]; then
 	APP="$OUT_DIR/travis-hoki-application-${NAME}.pdf"
-	node merge-pdf.js "$OUT_DIR/$BASE.pdf" "${RESUME_PDFS[0]}" "$APP"
+	node merge-pdf.js "$OUT_DIR/$BASE.pdf" "${RESUME_PDFS[0]}" "$APP" "$COMPANY"
 	echo "Built $NAME/$(basename "$APP")"
 elif [ "${#RESUME_PDFS[@]}" -eq 0 ]; then
 	echo "note: no resume PDF found in $NAME/ yet, skipped the combined application PDF." >&2

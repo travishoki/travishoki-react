@@ -131,6 +131,62 @@ found automatically. Override with `SITE=/other/checkout` if needed.
 `yarn build` runs this automatically, before Vite, so `public/` and `dist/`
 always ship the newest resume. Run it on its own with `yarn resume:sync`.
 
+## Gotchas
+
+Things that have caught people out, including me. Each one is cheap to avoid and
+annoying to debug.
+
+- **Checking the combined PDF's page count needs pdf-lib, not grep.** The two
+  Chrome-printed PDFs can be counted by parsing `/Kids`, but `merge-pdf.js` writes
+  the combined file through pdf-lib, which emits cross-reference and object streams.
+  Grepping it for `/Kids`, `/Count` or `/Type /Page` returns **0 rather than an
+  error**, so a perfectly good 3-page file looks empty. Since this is the file most
+  applications actually upload, use:
+
+  ```bash
+  node -e "const{PDFDocument}=require('./build/node_modules/pdf-lib');const fs=require('fs');
+  PDFDocument.load(fs.readFileSync(process.argv[1])).then(d=>console.log(d.getPageCount()))" <file.pdf>
+  ```
+
+- **`reset.sh` hands you a finished letter, not a skeleton.** `_template.content.js`
+  is a complete ClassDojo letter, and its intro and all three section bodies name
+  ClassDojo in prose. The headings interpolate `${company}` and so correct themselves,
+  which is what makes a half-edited file dangerous: the result is addressed to the
+  right company and praises the wrong one. Replace every body string. The template also
+  says "fourteen years" where `resume.content.js` says "15+ years", so editing it
+  lightly ships a number that contradicts the resume stapled to it.
+
+- **`CONTENT_FILE` is relative to `build/`, not to your shell.** `build.sh` cds to its
+  own directory first, which is why the tailored-resume example starts with `../` even
+  when the command is run from elsewhere. Constructing that path by reasoning from your
+  current directory gives a confusing module-not-found.
+
+- **`NAME` takes no spaces.** It becomes every output filename, and `build.sh`'s regex
+  on it is what decides master versus custom. Use `2026-12-01-NimbusTransit` or
+  `2026-12-01-nimbus-transit`, never `2026-12-01-Nimbus Transit`.
+
+- **A future-dated master folder hijacks publishing.** `sync-public.sh` takes the
+  lexically newest plain-dated folder and assumes that is the most recent. If a folder
+  dated ahead of today exists, a fresh `build.sh` writes `<today>/` and `sync-public.sh`
+  keeps publishing the future-dated one. Compare `ls applications-master | tail -3`
+  against `date +%F` before trusting a publish.
+
+- **The letter source is not preserved; the resume source is.** The tailored resume
+  lives in the dated folder beside its output, but the letter is written in
+  `content.js`, which the next `reset.sh` overwrites. To keep the letter text as a
+  record, copy `content.js` into the application folder before starting the next one.
+
+- **`nvm use` does nothing from a script or an agent's shell.** nvm is a shell
+  function, not a binary. Check `node -v` reads 22.x and switch it interactively if
+  not.
+
+- **Decoded PDF text runs words together at line breaks.** Verifying the ATS text
+  layer means decoding through the embedded ToUnicode CMaps, because Chrome subsets
+  its fonts and hex-encodes the strings. The decoded output has no separator where
+  lines broke, so `the frontend` and `accessibility work` come back as
+  `frontendaccessibility`. Match short phrases within a single line or you will think
+  the build dropped text that is present.
+
 ## Notes
 
 - The `travishoki-react` repo tracks only the master: the tooling in `build/`
@@ -140,12 +196,17 @@ always ship the newest resume. Run it on its own with `yarn resume:sync`.
   in git history from before this change.
 - The PDF is produced by headless Chrome printing the generated HTML.
 - Target resume length is 2 pages; the layout is tuned so it just fits.
-  Adding ~4 lines of content tips it to 3.
+  Adding ~4 lines of content tips it to 3. The cover letter should be 1 page.
+  Nothing enforces either, so check: a letter that spills leaves a second page
+  holding only the signature block. At the current styles, roughly 400 words of
+  body across three headings fills the page and roughly 460 spills, so a first
+  draft usually needs a trim-and-rebuild pass or two.
 - `cover-letter-build-html.js` supports a section's `body` as either a
   string or an array of paragraphs, for a second paragraph (e.g. a
   location/logistics note) without paying for a new heading's vertical space.
 - Identity (name, title, contact) comes from `shared/profile.js`, shared by
   the resume and every cover letter. Change it once and both rebuild correctly.
+  `merge-pdf.js` reads the name from there too, for the combined PDF's `/Author`.
 - Section headings in the cover letter interpolate `company`, so "Why I
   think X is awesome!" fills itself in from `job-description.md`.
 - Letters are ATS-friendly by construction: single column, no images, real
