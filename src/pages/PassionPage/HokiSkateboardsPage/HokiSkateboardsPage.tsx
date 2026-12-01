@@ -24,7 +24,7 @@ export const HokiSkateboardsPage = () => (
 		</section>
 		<section>
 			<div className="boxed-xl">
-				<div className="row gy-3">
+				<div className="row gy-3 justify-content-center">
 					<div className="col-sm-6">
 						<RetailWebsiteColumn />
 					</div>
