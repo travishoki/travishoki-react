@@ -30,7 +30,8 @@ export const Timpanogos = () => (
 					/>
 					<div className={styles.diplomaText}>
 						<p className="bold">High School Diploma</p>
-						<p>Aug 2009 - Apr 2006</p>
+						<p className={styles.date}>Started: Aug 2006</p>
+						<p className={styles.date}>Graduated: Apr 2009</p>
 					</div>
 
 					<Scholarships />
