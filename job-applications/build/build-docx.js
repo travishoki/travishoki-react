@@ -103,7 +103,7 @@ const doc = new Document({
 			},
 		],
 	},
-	title: 'Travis Hoki  –  Senior Software Engineer Resume',
+	title: 'Travis Hoki  –  Senior Software Development Engineer Resume',
 	numbering: {
 		config: [{
 			reference: 'resume-bullets',

@@ -33,7 +33,7 @@ const html = `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Travis Hoki  –  Senior Software Engineer Resume</title>
+<title>Travis Hoki  –  Senior Software Development Engineer Resume</title>
 <style>
 	@page { size: Letter; margin: 0.5in; }
 	* { box-sizing: border-box; }

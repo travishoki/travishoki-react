@@ -2,7 +2,7 @@
 // letter. Change a phone number or profile URL here and both rebuild correctly.
 module.exports = {
 	name: 'Travis Hoki',
-	title: 'Senior Software Engineer',
+	title: 'Senior Software Development Engineer',
 	contact: [
 		[
 			{ text: 'Pleasant Grove, Utah' },
