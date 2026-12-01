@@ -1,0 +1,97 @@
+@use 'styles' as *;
+
+$badge-size: 120px;
+$image-size: 100px;
+
+// Matches the Trailhead badge row below, which overrides the global
+// 25px/30px section heading size.
+.heading {
+	font-size: 24px;
+	// Tight, because the date line below carries the rest of the gap.
+	margin-bottom: 4px;
+}
+
+.dates {
+	font-size: 14px;
+	margin: 0 0 10px;
+	text-align: center;
+}
+
+.badgeList {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 30px;
+	justify-content: center;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+
+	// Same as the Trailhead row: on phones the badges stay on one line and
+	// scroll sideways rather than stacking.
+	@include phone-down {
+		flex-wrap: nowrap;
+		justify-content: flex-start;
+		overflow-x: auto;
+	}
+}
+
+// Centres both children on the cell. Without this the 100px image sits
+// left-aligned in the 120px cell while the title row centres itself, so the
+// two end up 10px out of line with each other.
+.badge {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	flex-shrink: 0;
+	width: $badge-size;
+}
+
+.badgeImageLink {
+	display: flex;
+}
+
+.badgeImage {
+	height: $image-size;
+	width: $image-size;
+}
+
+// Stacks the title over the certificate icon. The title sits in its own
+// anchor so the icon can be a sibling link rather than a nested one, and
+// stacking keeps the title centred on the badge rather than offset by the
+// icon sharing its line.
+.titleRow {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 4px 0 0;
+}
+
+.badgeTitle {
+	color: inherit;
+	font-size: 12px;
+	font-weight: bold;
+	line-height: 14px;
+	text-align: center;
+	text-decoration: none;
+
+	&:hover,
+	&:focus-visible {
+		text-decoration: underline;
+	}
+}
+
+// Sized up from the 12px title text: a 12px glyph reads as a smudge rather
+// than a deliberate icon. On its own line there is room for a larger one.
+.certificateLink {
+	color: inherit;
+	display: flex;
+	flex-shrink: 0;
+	font-size: 18px;
+
+	&:hover,
+	&:focus-visible {
+		color: inherit;
+		opacity: 0.75;
+	}
+}
