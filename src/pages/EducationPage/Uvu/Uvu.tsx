@@ -32,8 +32,8 @@ export const Uvu = () => (
 						<div className="mb-3">
 							<p>Digital Media Major</p>
 							<p className="bold">Bachelor of Science</p>
-							<p>Internet Technology Emphasis</p>
-							<p>Aug 2009 - May 2014</p>
+							<p>Internet Technologies Emphasis</p>
+							<p>Aug 2009 - May 1, 2014</p>
 						</div>
 						<div className="mb-3">
 							<p className="bold">Associate in Applied Science</p>

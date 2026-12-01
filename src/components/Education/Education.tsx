@@ -17,6 +17,6 @@ export const Education = () => (
 		/>
 		<p>Digital Media Major</p>
 		<p className="bold">Bachelor of Science</p>
-		<p>Internet Technology Emphasis</p>
+		<p>Internet Technologies Emphasis</p>
 	</section>
 );

@@ -165,7 +165,7 @@ module.exports = {
 	education: [
 		[
 			'Bachelor of Science, Digital Media',
-			' (Emphasis in Internet Technology)  –  Utah Valley University  (May 2014)',
+			' (Internet Technologies Emphasis)  –  Utah Valley University  (May 2014)',
 		],
 		[
 			'Associate in Applied Science, Digital Communication Technology',
