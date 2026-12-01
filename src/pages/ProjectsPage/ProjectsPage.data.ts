@@ -115,13 +115,13 @@ const PROJECTS: ProjectInput[] = [
 			Images.ImgSpiffTranslationsSpanish,
 			{
 				caption:
-					"In dev mode there's an option to switch to X's. A quick and easy way for use to make sure strings are translated.",
+					"In dev mode there's an option to switch to X's. A quick and easy way for us to make sure strings are translated.",
 				filename: Images.ImgSpiffTranslationsXxx,
 			},
 			{ filename: Images.ImgSpiffTranslationsTableEnglish },
 			{
 				caption:
-					"In dev mode there's an option to switch to X's. A quick and easy way for use to make sure strings are translated.",
+					"In dev mode there's an option to switch to X's. A quick and easy way for us to make sure strings are translated.",
 				filename: Images.ImgSpiffTranslationsTableXxx,
 			},
 		],
@@ -697,7 +697,7 @@ const PROJECTS: ProjectInput[] = [
 		contributions: [
 			'Stripe Integration',
 			'Front-end and Back-end',
-			'integrating courses the custom LMS.',
+			'Integrating courses into the custom LMS.',
 		],
 		description:
 			'Creative Media Group is a full service media production house based in Orem, Utah. We specialize in high quality digital video production, post-production, and motion graphics.',
@@ -935,7 +935,7 @@ const PROJECTS: ProjectInput[] = [
 			Images.ImgEnsparkEmailEtiquette,
 		],
 		learned:
-			"This was my first tech job. I had a lot of fun learning and growing. I'm thankful for those at Enspark that gave me a change and got my career started.",
+			"This was my first tech job. I had a lot of fun learning and growing. I'm thankful for those at Enspark that gave me a chance and got my career started.",
 		subtitle: 'eLearning Courses',
 		techs: [TECH.ACTION_SCRIPT],
 	},

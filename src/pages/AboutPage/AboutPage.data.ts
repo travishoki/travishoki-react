@@ -76,8 +76,8 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 			'It was really cool to see how classmates would take feedback and improve their stories. Every time a story was pitched it was better than before. You quickly grow a comradery with people in the stand up community. It was so awesome to see classmates develop their sets then get up at open mic and actually perform!',
 			'Watching comedy and creative writing has helped me through the last couple of years. Sharing my humor and creativity with others has been a way of coping with my own anxiety and depression. I’ve had fun being able to dabble in it myself now. This was an awesome experience!',
 			'In 2019, I completed a five-week workshop at Comedy Sports. 2 hours a week we practiced improv exercises and skits, and pushed ourselves to change the way we think and communicate.',
-			'I wanted to challenge myself to get out side of my comfort zone, loosen up, and put myself out there. I wanted to improve my public speaking skills, and gain some more confidence.',
-			'This was a fun experience, and I’m glad I was able to do it. It’s such a positive atmosphere. Everyone collaborated and builds off of each other.',
+			'I wanted to challenge myself to get outside of my comfort zone, loosen up, and put myself out there. I wanted to improve my public speaking skills, and gain some more confidence.',
+			'This was a fun experience, and I’m glad I was able to do it. It’s such a positive atmosphere. Everyone collaborated and built off of each other.',
 		],
 		imgLarge: ImgStandupComedy,
 		imgLargeDimensions: [1440, 1440],
@@ -87,7 +87,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 	{
 		title: 'Doggo',
 		itemKey: '6',
-		description: `My Australian son. Koda is our Australian Shepherd doggy. My oldest son called him “Diggy “. We adopted him from the Puppy Barn ${KODA_AGE} years ago. He is an important part of our family.`,
+		description: `My Australian son. Koda is our Australian Shepherd doggy. My oldest son called him “Diggy”. We adopted him from the Puppy Barn ${KODA_AGE} years ago. He is an important part of our family.`,
 		imgLarge: ImgKoda,
 		imgLargeDimensions: [1536, 2048],
 		imgSmall: ImgKodaSmall,
@@ -96,7 +96,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		title: 'Skateboarding',
 		itemKey: 'skateboarding',
 		description:
-			'Skatingboarding is a big stress reliever for me. I always have my board in the trunk of my car and use it whenever possible. Why walk anywhere when you can skateboard?',
+			'Skateboarding is a big stress reliever for me. I always have my board in the trunk of my car and use it whenever possible. Why walk anywhere when you can skateboard?',
 		imgLarge: ImgSkateboard,
 		imgLargeDimensions: [2048, 1367],
 		imgSmall: ImgSkateboardSmall,
@@ -126,7 +126,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		title: 'Breakdance',
 		itemKey: 'breakdance',
 		description: [
-			"Breakdancing is one of my favorite form of exercise. Other developers don't seem to have the need to spin on the ground like I do, weird!",
+			"Breakdancing is one of my favorite forms of exercise. Other developers don't seem to have the need to spin on the ground like I do, weird!",
 			'I started breakdancing in Jr High. I got really involved in the HipHop culture and scene. I went to as many breakdance clubs as I could and competed in breakdance battles.',
 			"In college, I joined the Green Man Group. They are UVU's Drum Line. We performed at UVU basketball games, a variety of UVU events, Grizzly Hockey games, the Olympic Oval, the Hope of America, and Jazz Basketball games.",
 		],
