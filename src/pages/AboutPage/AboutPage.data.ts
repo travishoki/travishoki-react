@@ -51,7 +51,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		title: 'Cub Scouts',
 		itemKey: 'cub-scouts',
 		description:
-			"In 2025, I started volunteering with Cub Scouts. I'm happy the scouting program that I loved as a kid is still around for my sons. Each of us parents are active in the pack. I'm the Bear's den leader. I've enjoyed working with the kids and other leaders.",
+			"In 2025, I started volunteering with Cub Scouts. I'm happy the scouting program that I loved as a kid is still around for my sons. Each of us parents are active in the pack. I started as the Bears' assistant den leader, then became the Webelos den leader. I've enjoyed working with the kids and other leaders.",
 		imgLarge: ImgCubScouts,
 		imgLargeDimensions: [1518, 2024],
 		imgSmall: ImgCubScoutsSmall,

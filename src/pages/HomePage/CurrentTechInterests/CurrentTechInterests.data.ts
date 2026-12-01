@@ -21,7 +21,7 @@ export const CURRENT_TECH_INTERESTS: InterestItem[] = [
 		title: 'React Native',
 		desc: [
 			'What I love about React Native is that I can dive right into building actual iOS and Android apps using the exact same React skills I already use on the web. Rather than running in a browser, my code renders real native UI component. That means my apps actually look and feel like they belong on your phone.',
-			"As a web developer with a passion for building things outside of work, React Native is a natural next step. I'm exploring it through my Hoki Skateboards app project, where the goal is to ship something real and learn by doing.",
+			'As a web developer with a passion for building things outside of work, React Native was a natural next step. I learned it by doing, building my Hoki Skateboards app and shipping it to both the Apple App Store and Google Play Store.',
 		],
 		img: ImgReactNative,
 	},

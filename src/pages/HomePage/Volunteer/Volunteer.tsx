@@ -25,11 +25,11 @@ export const Volunteer = () => (
 		<div className={classNames('row gy-3', styles.leaderPositions)}>
 			<div className="col-auto">
 				<p>Bear&apos;s Assistant Den Leader</p>
-				<p>Since Spring of 2025</p>
+				<p>Spring of 2025</p>
 			</div>
 			<div className="col-auto">
 				<p>Webelos&apos; Den Leader</p>
-				<p>Summer of 2026</p>
+				<p>Since Summer of 2026</p>
 			</div>
 		</div>
 	</section>

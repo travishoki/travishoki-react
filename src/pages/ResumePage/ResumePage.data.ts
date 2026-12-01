@@ -72,11 +72,11 @@ export const RESUME_DATA: ResumeDataType[] = [
 		dateEnd: 'Mar. 2024',
 		dateStart: 'Aug. 2021',
 		description:
-			'I really enjoyed the challenge of designing and implementing our internationalization/translation infrastructure, which taught me a lot about architecting scalable software for global reach. I found purpose and fulfillment collaborating with the fellow front end developers building out custom automation scripts and enforcing robust ESLint, TypeScript, and unit testing standards. This experience deepened my appreciation for code maintainability, showing me how the right technical guardrails can empower a team to move faster without sacrificing quality.',
+			'I really enjoyed the challenge of helping design and implement our internationalization/translation infrastructure, which taught me a lot about architecting scalable software for global reach. I found purpose and fulfillment collaborating with the fellow front end developers building out custom automation scripts and enforcing robust ESLint, TypeScript, and unit testing standards. This experience deepened my appreciation for code maintainability, showing me how the right technical guardrails can empower a team to move faster without sacrificing quality.',
 		img: ImgSpiff,
 		position: 'Frontend Engineer',
 		tasks: [
-			'Architected the frontend internationalization infrastructure from the ground up and migrated thousands of hardcoded strings across the application. Launched the product in Japanese, Spanish, and additional locales, a top-priority value driver for Spiff and Salesforce.',
+			'Helped build the frontend internationalization infrastructure from the ground up and migrated thousands of hardcoded strings across the application. Launched the product in Japanese, Spanish, and additional locales, a top-priority value driver for Spiff and Salesforce.',
 			'Built a dev-mode pseudo-localization toggle that renders every translated string as X’s. It became the team’s standard pre-merge check, letting any engineer spot untranslated UI in seconds.',
 			'Authored custom automated tooling scripts (dead-code detection, unused-export pruning, lint enforcement) that systematically drove down technical debt across the repository.',
 			'Built a recursive component tree that renders company org hierarchies at any depth, powering team-based commission structures for enterprise accounts.',
@@ -101,11 +101,11 @@ export const RESUME_DATA: ResumeDataType[] = [
 		dateEnd: 'Aug. 2021',
 		dateStart: 'Dec. 2020',
 		description:
-			'I found the most fulfillment in mentoring and pair programming with other developers, finding true value in building those peer relationships. Beyond team collaboration, I really enjoyed designing infrastructure, defining team conventions and best practices, and driving technical discussions.',
+			'I found the most fulfillment in mentoring and pair programming with other developers, finding true value in building those peer relationships. Beyond team collaboration, I really enjoyed helping design infrastructure, define team conventions and best practices, and drive technical discussions.',
 		img: ImgXant,
 		position: 'Senior Software Engineer',
 		tasks: [
-			'Authored the frontend architectural standards and documentation adopted across the engineering organization, establishing shared conventions for component structure, state management, and testing.',
+			'Helped define the frontend architectural standards and documentation adopted across the engineering organization, establishing shared conventions for component structure, state management, and testing.',
 			'Mentored mid-level and junior developers through regular pair-programming sessions, accelerating feature delivery and onboarding.',
 			'Modernized legacy core technologies and syntax paradigms, improving runtime performance and reducing maintenance burden.',
 		],
@@ -141,7 +141,7 @@ export const RESUME_DATA: ResumeDataType[] = [
 		position: 'Front-end Developer',
 		tasks: [
 			'Owned the frontend for all User Generated Content on a high-traffic national e-commerce site: ratings, reviews, customer photos, and Q&A.',
-			'Launched customer review images end to end, validating and formatting uploads client-side before pushing to AWS; A/B tested to a confirmed positive revenue impact.',
+			'Launched customer review images end to end, validating and formatting uploads client-side before pushing to AWS; A/B tested to confirm no negative impact on revenue.',
 			'Took a hackathon project from concept to finalist in 24 hours, then to production in three weeks; it won a 50/50 A/B test on conversion and shipped site-wide.',
 			'Led the site-wide migration of star ratings behind feature flags and introduced rating-only reviews, coordinating simultaneous multi-department deploys.',
 			'Built an internal SEO admin portal (React, Redux, Node.js, Express) and rearchitected a WordPress plugin into the embeddable affiliate-links widget that launched the affiliate program.',
@@ -155,7 +155,7 @@ export const RESUME_DATA: ResumeDataType[] = [
 		description:
 			'Working within a agile, fast-paced team, we moved quickly gathering feedback from the owners, marketing, and customer. As we scaled the software to accommodate a rapidly growing number of students and accounts, I focused heavily on performance optimization, learning how to write highly efficient code at scale. I strived to become an expert in Angular, ensuring our implementation was as streamlined as possible. This role also provided my first experience collaborating with an international team of developers, which taught me how to work effectively across global time zones and cultures.',
 		img: ImgRoomChoice,
-		position: 'Full Stack Web-App Developer',
+		position: 'Full Stack Developer',
 		tasks: [
 			'Developed full-stack features for student-housing software using AngularJS and Python/Django.',
 			'Built app features combining front-end logic, a PostgreSQL database, and backend API management.',
@@ -180,7 +180,7 @@ export const RESUME_DATA: ResumeDataType[] = [
 		description:
 			'As my first technical job, this was such a great place for me to learn and grow. I had many mentors whom I still credit for much of my success throughout my career. I got to wear many hats and took part in many facets of our eLearning technology, including course building, the marketing website, and the learning management system. Along with the core eLearning products, I had the privilege of working with many small business owners to build out custom websites and features.',
 		img: ImgEnspark,
-		position: 'Custom Web Developer',
+		position: 'Custom Developer',
 		tasks: [
 			'Developed full-stack features via PHP and JavaScript.',
 			'Crafted highly tailored, interactive web components utilizing JavaScript, HTML, and CSS.',

@@ -49,6 +49,7 @@ const PROJECTS: ProjectInput[] = [
 		subtitle: 'Safe Foods',
 		techs: [
 			TECH.REACT_JS,
+			TECH.TYPESCRIPT,
 			TECH.JAVASCRIPT,
 			TECH.JEST,
 			TECH.CSS,
@@ -102,10 +103,10 @@ const PROJECTS: ProjectInput[] = [
 		itemKey: 'spiff-translations',
 		company: 'Spiff',
 		contributions: [
-			'Migrated hundreds of hardcoded strings across the codebase to use the i18n translation system.',
+			'Migrated thousands of hardcoded strings across the codebase to use the i18n translation system.',
 		],
 		description: [
-			'Developed the infrastructure for string translations, expanding global platform accessibility.',
+			'Helped build the infrastructure for string translations, expanding global platform accessibility.',
 			'Internationalization was a high-priority value add for Spiff and Salesforce, enabling the product to serve a worldwide customer base.',
 		],
 		gallery: [
@@ -268,7 +269,7 @@ const PROJECTS: ProjectInput[] = [
 		],
 		description: [
 			'As part of the User Generated Content (UGC) Team, I helped own the product review experience. Customer review images was one of the projects I was most proud of, a meaningful trust signal for shoppers and a significant value add for Overstock.',
-			'Worked with my team to enable customers to submit photos alongside their reviews, then A/B tested the feature to confirm a positive impact on revenue.',
+			'Worked with my team to enable customers to submit photos alongside their reviews, then A/B tested the feature to confirm it did not negatively affect revenue.',
 		],
 		gallery: [
 			{
