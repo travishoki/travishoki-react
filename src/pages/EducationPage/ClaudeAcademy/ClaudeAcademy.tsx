@@ -4,6 +4,7 @@ import { ExternalLink } from '~components/ExternalLink/ExternalLink';
 import { SvgIconPdf } from '~svg/SvgIconPdf';
 
 import { CLAUDE_ACADEMY_BADGES } from './ClaudeAcademy.data';
+import { AnthropicIcon } from '../AnthropicIcon/AnthropicIcon';
 import {
 	CERTIFICATE_BASE_PATH,
 	CLAUDE_ACADEMY_COURSE_BASE_URL,
@@ -15,6 +16,7 @@ export const ClaudeAcademy = () => (
 	<section className="primary-four">
 		<div className="boxed-xl">
 			<h2 className={styles.heading}>
+				<AnthropicIcon />
 				Completed Anthropic&apos;s Claude Academy Badges
 			</h2>
 			<p className={styles.dates}>Dec 2026</p>

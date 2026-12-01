@@ -5,8 +5,13 @@ $image-size: 100px;
 
 // Matches the Trailhead badge row below, which overrides the global
 // 25px/30px section heading size.
+// Flex so the Claude mark sits vertically centred against the text rather
+// than on its baseline, matching the Trailhead heading below.
 .heading {
+	align-items: center;
+	display: flex;
 	font-size: 24px;
+	justify-content: center;
 	// Tight, because the date line below carries the rest of the gap.
 	margin-bottom: 4px;
 }

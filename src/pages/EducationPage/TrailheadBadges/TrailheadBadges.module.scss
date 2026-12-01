@@ -2,10 +2,22 @@
 
 // Matches the "Salesforce's Ranger Status" heading in the section above,
 // which overrides the global 25px/30px section heading size.
+// Flex so the Salesforce mark sits vertically centred against the text
+// rather than on its baseline, which leaves it looking dropped.
 .heading {
+	align-items: center;
+	display: flex;
 	font-size: 24px;
+	justify-content: center;
 	// Tight, because the date line below carries the rest of the gap.
 	margin-bottom: 4px;
+
+	// The shared SalesforceIcon is sized for inline body text, so scale it up
+	// here to hold its own beside a 24px heading.
+	img {
+		margin-right: 8px;
+		width: 28px;
+	}
 }
 
 .dates {

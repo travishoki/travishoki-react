@@ -15,6 +15,7 @@ export const SvgIconPdf = ({
 	size = svgDefaultProps.size,
 }: SvgIconProps): ReactElement => (
 	<svg
+		aria-hidden="true"
 		className={className}
 		fill="none"
 		height={size}
