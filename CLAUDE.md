@@ -42,49 +42,78 @@ icu4c dylib) and Jest 30 fails the whole run rather than falling back. Do not re
 
 ## Architecture
 
-**Routing.** `src/index.tsx` -> `AppRoutes.tsx` -> `App.tsx`. `AppRoutes` holds every
-route and wraps all of them in one `<Suspense>`; each page is a `React.lazy` import that
-maps the module's named export onto `default`. Paths come from `~const/Routes.const.ts`,
-which exports `ROUTES` (plain paths, also used for links) and `ROUTE_PATTERNS` (the same
-object with the parameterized variants for `PROJECT` and `PROJECTS` overridden). Routes
-that need metadata are wrapped in the local `SeoRoute`, which pairs the element with an
-entry in `PageSeo.data.ts` keyed by the `ROUTES` value.
+**Routing.**
 
-**`itemKey` is the identity convention.** Collections of content use a string `itemKey`
-as a stable id, and it doubles as the URL segment: `/project/:paramItemKey` resolves
-against `PROJECTS_DATA`. `src/helpers/itemKeys.ts` exports `hasUniqueItemKeys` and
-`hasNoEmptyItemKeys`, and data files get a test asserting both (see
-`ProjectsPage.data.test.ts`, `AboutPage.data.test.ts`). Add that test when you add a
-keyed data file, since a duplicate key silently breaks routing rather than failing a build.
+- `src/index.tsx` -> `AppRoutes.tsx` -> `App.tsx`.
+- `AppRoutes` holds every route and wraps all of them in a single `<Suspense>`.
+- Each page is a `React.lazy` import that maps the module's named export onto `default`.
+- Paths come from `~const/Routes.const.ts`, which exports two objects:
+  - `ROUTES`, the plain paths, also what you use when building links.
+  - `ROUTE_PATTERNS`, the same object with parameterized variants overridden for
+    `PROJECT` (`/project/:paramItemKey`) and `PROJECTS`
+    (`/projects/:paramFilter?/:paramSearch?`).
+- Routes needing metadata are wrapped in the local `SeoRoute`, which pairs the element
+  with an entry in `PageSeo.data.ts` keyed by the `ROUTES` value.
 
-**Derived data.** `ProjectsPage.data.ts` is the pattern to follow: a private `PROJECTS`
-array typed as `ProjectInput` (`Omit<ProjectType, 'companySlug'>`), mapped at module scope
-into the exported `PROJECTS_DATA` with the derived field filled in. Derive in the data
-file, not in components.
+**`itemKey` is the identity convention.**
+
+- Content collections use a string `itemKey` as a stable id.
+- It doubles as the URL segment: `/project/:paramItemKey` resolves against `PROJECTS_DATA`.
+- `src/helpers/itemKeys.ts` exports `hasUniqueItemKeys` and `hasNoEmptyItemKeys`.
+- Keyed data files get a test asserting both. See `ProjectsPage.data.test.ts` and
+  `AboutPage.data.test.ts`.
+- Add that test whenever you add a keyed data file. A duplicate key silently breaks
+  routing instead of failing a build.
+
+**Derived data.** `ProjectsPage.data.ts` is the pattern to follow:
+
+- A private `PROJECTS` array typed as `ProjectInput`, which is
+  `Omit<ProjectType, 'companySlug'>`.
+- Mapped at module scope into the exported `PROJECTS_DATA`, with the derived field
+  filled in.
+- Derive in the data file, never in a component.
 
 **Styling.** Two layers that coexist:
 
 - Global, from `App.tsx` importing `./styles/styles.scss`. Gives you the element and
-  utility classes used directly in JSX: `section` background modifiers (`primary-one`
-  through `primary-five`, `white`, `gray-one`..`gray-five`), width wrappers (`boxed-sm`,
-  `boxed`, `boxed-lg`, `boxed-xl`), and the default centered 25px/30px `h2`/`h3` inside
-  `section`.
-- Per-component CSS Modules (`Thing.module.scss`), which start with `@use 'styles' as *;`
-  to pull in `src/styles/_index.scss`. That forwards the output-free tokens and mixins
-  only: colors, the `phone-sm-down` / `phone-down` / `tablet-up` media mixins, the
-  `$z-index-*` scale, and placeholders. `src` is on the Sass load path via `vite.config.ts`.
+  utility classes used directly in JSX:
+  - `section` background modifiers: `primary-one` through `primary-five`, `white`,
+    `gray-one` through `gray-five`.
+  - Width wrappers: `boxed-sm` (300px), `boxed` (600px), `boxed-lg` (900px),
+    `boxed-xl` (1024px).
+  - A default centered, bold 25px/30px `h2`/`h3` inside any `section`.
+- Per-component CSS Modules (`Thing.module.scss`), which open with `@use 'styles' as *;`
+  to pull in `src/styles/_index.scss`. That forwards output-free tokens and mixins only:
+  - Colors.
+  - The `phone-sm-down` (500px), `phone-down` (767px), and `tablet-up` (768px) media
+    mixins.
+  - The `$z-index-*` scale.
+  - Placeholders.
+  - Resolution of the bare `styles` specifier works because `src` is on the Sass load
+    path, set in `vite.config.ts` and mirrored for Jest by stubbing SCSS entirely.
 
-Always take z-index values from `src/styles/z-index.scss` rather than writing a number.
-Stylelint enforces `order/properties-alphabetical-order`, so declarations inside a block
-are alphabetical.
+Two rules that apply to both layers:
 
-**Path aliases.** `~animations`, `~components`, `~const`, `~helpers`, `~hooks`, `~images`,
-`~svg`, `~types`, plus bare `src`. These are declared in three places that must stay in
-sync: `vite.config.ts` (`resolve.alias`), `tsconfig.json` (`paths`), and
-`jest.config.ts` (`moduleNameMapper`). Note that ESLint's `import/resolver.alias` map in
-`eslint.config.js` is missing `~types` and `src`, and Jest's mapper is missing `~types`,
-so a new `~types` import resolves at build and type-check time but can trip ESLint and
-will not resolve in a Jest test. Add the alias to all four if you lean on it.
+- Take z-index values from `src/styles/z-index.scss` rather than writing a number.
+- Stylelint enforces `order/properties-alphabetical-order`, so declarations inside a
+  block are alphabetical.
+
+**Path aliases.** `~animations`, `~components`, `~const`, `~helpers`, `~hooks`,
+`~images`, `~svg`, `~types`, plus a bare `src`. They are declared in four places that
+must stay in sync, and currently do not:
+
+- `vite.config.ts` (`resolve.alias`) has all eight, plus `src`.
+- `tsconfig.json` (`paths`) has all eight. No `src`.
+- `jest.config.ts` (`moduleNameMapper`) is missing `~types` and `src`.
+- `eslint.config.js` (`settings.import/resolver.alias`) is missing `~types` and `src`.
+
+Consequences:
+
+- A `~types` import builds and type-checks, but can trip ESLint's `import` rules and
+  will not resolve in a Jest test. Two files import through it today
+  (`ContactLink.tsx`, `ItemLink.tsx`), neither of which has a test.
+- A bare `src` import works only in Vite. Nothing uses it; prefer the `~` aliases.
+- If you lean on `~types`, add it to the Jest and ESLint maps first.
 
 ## Code conventions
 
