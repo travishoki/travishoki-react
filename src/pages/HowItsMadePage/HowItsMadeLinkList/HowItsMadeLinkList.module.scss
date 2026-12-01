@@ -1,7 +1,9 @@
 @use 'styles' as *;
 
+// Stacks the full-width Github tile over the row of the other four.
 .howItsMadeLinks {
 	display: flex;
+	flex-direction: column;
 
 	@include phone-down {
 		gap: 10px;
@@ -11,6 +13,32 @@
 	@include tablet-up {
 		gap: 20px;
 		padding: 20px 0;
+	}
+}
+
+// Two of the four columns below it: two tile widths plus the gap between
+// them, which works out to half the row minus half a gap.
+.githubItem {
+	margin: 0 auto;
+
+	@include phone-down {
+		width: calc(50% - 5px);
+	}
+
+	@include tablet-up {
+		width: calc(50% - 10px);
+	}
+}
+
+.linkRow {
+	display: flex;
+
+	@include phone-down {
+		gap: 10px;
+	}
+
+	@include tablet-up {
+		gap: 20px;
 	}
 }
 

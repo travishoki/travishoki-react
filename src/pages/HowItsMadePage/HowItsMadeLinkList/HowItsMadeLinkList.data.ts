@@ -2,7 +2,11 @@ import { FunctionComponent } from 'react';
 
 import { IconDefinition } from '@fortawesome/fontawesome-svg-core';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
-import { faBook, faBoxOpen } from '@fortawesome/free-solid-svg-icons';
+import {
+	faBook,
+	faBoxOpen,
+	faListCheck,
+} from '@fortawesome/free-solid-svg-icons';
 
 import { SvgIconClaude } from '~svg/SvgIconClaude';
 import { SvgIconProps } from '~svg/const';
@@ -17,14 +21,17 @@ export type HowItsMadeLink = {
 	label: string;
 };
 
+// Rendered on its own row above the rest: the repo is the thing the other
+// links all live inside, so it reads as the heading of the group.
+export const GITHUB_LINK: HowItsMadeLink = {
+	itemKey: 'github',
+	description: 'Source Code',
+	href: 'https://github.com/travishoki/travishoki-react',
+	icon: faGithub,
+	label: 'Github',
+};
+
 export const HOW_ITS_MADE_LINKS: HowItsMadeLink[] = [
-	{
-		itemKey: 'github',
-		description: 'Source Code',
-		href: 'https://github.com/travishoki/travishoki-react',
-		icon: faGithub,
-		label: 'Github',
-	},
 	{
 		itemKey: 'package-json',
 		description: 'Dependencies',
@@ -38,6 +45,13 @@ export const HOW_ITS_MADE_LINKS: HowItsMadeLink[] = [
 		href: 'https://github.com/travishoki/travishoki-react/blob/master/CLAUDE.md',
 		icon: SvgIconClaude,
 		label: 'CLAUDE.md',
+	},
+	{
+		itemKey: 'eslint-config',
+		description: 'Lint Rules',
+		href: 'https://github.com/travishoki/travishoki-react/blob/master/eslint.config.js',
+		icon: faListCheck,
+		label: 'ESLint',
 	},
 	{
 		itemKey: 'component-library',
