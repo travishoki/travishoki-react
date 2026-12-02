@@ -37,3 +37,13 @@
 		max-width: 250px;
 	}
 }
+
+// The panel is wider than the 600px photo between 650px and the 768px tablet
+// breakpoint, and the wrapper is a plain block, so the photo sat flush left
+// under its own centred caption. Shrinking the wrapper to the photo also pulls
+// in the hover overlay, which is sized to the wrapper and otherwise overhangs
+// the photo's right edge as a dark, clickable strip.
+.graduationPhoto {
+	@include centered-block;
+	width: fit-content;
+}

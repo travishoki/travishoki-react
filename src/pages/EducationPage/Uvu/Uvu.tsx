@@ -47,8 +47,8 @@ export const Uvu = () => (
 				<Panel>
 					<ImageMaximizable
 						alt="University Graduation"
+						className={styles.graduationPhoto}
 						dimensions={[SMALL_WIDTH, SMALL_HEIGHT]}
-						imageClassName="picture"
 						src={ImgUvuGraduation}
 						srcLargeDimensions={[LARGE_WIDTH, LARGE_HEIGHT]}
 					/>

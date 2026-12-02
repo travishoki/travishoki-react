@@ -45,8 +45,8 @@ export const Timpanogos = () => (
 				<Panel>
 					<ImageMaximizable
 						alt="High School Graduation"
+						className={styles.graduationPhoto}
 						dimensions={[IMG_WIDTH, IMG_HEIGHT]}
-						imageClassName="picture"
 						src={ImgTimpanogosGraduation}
 					/>
 					<ImageCaption>
