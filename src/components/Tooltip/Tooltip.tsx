@@ -16,7 +16,7 @@ import styles from './Tooltip.module.scss';
 export const Tooltip = ({
 	children,
 	className,
-	hideOnPhone = false,
+	hideOnNarrow = false,
 	id,
 	multiline = false,
 	text,
@@ -26,7 +26,7 @@ export const Tooltip = ({
 		{text && (
 			<span
 				className={classNames(styles.tooltip, {
-					[styles.hideOnPhone]: hideOnPhone,
+					[styles.hideOnNarrow]: hideOnNarrow,
 					[styles.multiline]: multiline,
 				})}
 				id={id}
@@ -42,11 +42,12 @@ type TooltipProps = {
 	children: ReactNode;
 	className?: string;
 	/**
-	 * Drop the bubble entirely on phones. Use it when the anchor sits in a
-	 * scrolling container, which would clip the bubble and give the container
-	 * a stray scrollbar. Touch devices cannot hover it open anyway.
+	 * Drop the bubble entirely at narrow widths (under 800px). Use it when the
+	 * anchor sits in a scrolling container, which would clip the bubble and
+	 * give the container a stray scrollbar. Touch devices cannot hover it open
+	 * anyway.
 	 */
-	hideOnPhone?: boolean;
+	hideOnNarrow?: boolean;
 	id?: string;
 	/** Let the text wrap to a fixed-width block instead of one nowrap line. */
 	multiline?: boolean;

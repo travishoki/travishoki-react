@@ -21,7 +21,7 @@ export const TrailheadBadge = ({ badge }: TrailheadBadgeProps) => {
 		<li className={styles.badge}>
 			<Tooltip
 				className={styles.tooltipAnchor}
-				hideOnPhone
+				hideOnNarrow
 				id={descriptionId}
 				multiline
 				text={description}

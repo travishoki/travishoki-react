@@ -17,3 +17,11 @@ $nav-breakpoint: 900px;
 		@content;
 	}
 }
+
+// Small tablets and narrow windows, where a fixed-width row of cards has
+// usually run out of room even though the phone breakpoint has passed.
+@mixin tablet-sm-down {
+	@media (max-width: 819px) {
+		@content;
+	}
+}

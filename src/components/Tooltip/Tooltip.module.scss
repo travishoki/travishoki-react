@@ -48,8 +48,10 @@ $multiline-width-phone: 160px;
 	}
 }
 
-.hideOnPhone {
-	@include phone-down {
+// For anchors that sit inside a horizontal scroll container, which would clip
+// the bubble: the narrow widths are where such a row tends to start scrolling.
+.hideOnNarrow {
+	@include tablet-sm-down {
 		display: none;
 	}
 }

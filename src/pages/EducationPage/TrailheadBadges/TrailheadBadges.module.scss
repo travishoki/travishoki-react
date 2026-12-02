@@ -35,12 +35,17 @@
 	margin: 0;
 	padding: 0;
 
-	// On phones the row stays on one line and scrolls sideways rather than
-	// stacking. The badges pass `hideOnPhone` to their tooltip so nothing is
-	// left overflowing this scroll container.
-	@include phone-down {
+	// Five 120px badges plus their gaps need 720px, and the tooltip on the
+	// first one starts pushing past the left edge of the page at 820px, so
+	// below that the row stays on one line and scrolls sideways rather than
+	// stacking. `safe center` keeps it centred while it still fits and falls
+	// back to flex-start once it overflows, since a centred overflow leaves the
+	// first badge unreachable. The badges pass `hideOnNarrow` to their tooltip
+	// so no bubble is left inside this scroll container.
+	@include tablet-sm-down {
 		flex-wrap: nowrap;
 		justify-content: flex-start;
+		justify-content: safe center;
 		overflow-x: auto;
 	}
 }
