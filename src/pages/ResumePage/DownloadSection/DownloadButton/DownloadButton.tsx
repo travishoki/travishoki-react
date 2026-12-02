@@ -5,14 +5,23 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
 import { HTMLMotionProps, motion } from 'motion/react';
 
+import { SvgIconPdf } from '~svg/SvgIconPdf';
+
 import styles from './DownloadButton.module.scss';
 
 const ICON_MAP = {
 	faDownload,
 	faLink,
+	svgIconPdf: SvgIconPdf,
 };
 
+// A FontAwesome icon is a plain object; our own SVG icons are components.
+const isSvgComponent = (
+	icon: (typeof ICON_MAP)[keyof typeof ICON_MAP],
+): icon is typeof SvgIconPdf => typeof icon === 'function';
+
 export const DownloadButton = ({
+	accent = false,
 	caption,
 	delay = 0,
 	icon,
@@ -23,6 +32,7 @@ export const DownloadButton = ({
 	<motion.a
 		animate={{ scale: 1 }}
 		className={classNames(styles.downloadButton, {
+			[styles.accent]: accent,
 			[styles.hero]: isHero,
 			[styles.secondary]: !isHero,
 		})}
@@ -37,12 +47,21 @@ export const DownloadButton = ({
 			{caption && <span className={styles.caption}>{caption}</span>}
 		</div>
 		<div className={styles.icon}>
-			<FontAwesomeIcon className={styles.iconSvg} icon={ICON_MAP[icon]} />
+			{isSvgComponent(ICON_MAP[icon]) ? (
+				React.createElement(ICON_MAP[icon], {
+					className: styles.iconSvg,
+					color: 'currentColor',
+				})
+			) : (
+				<FontAwesomeIcon className={styles.iconSvg} icon={ICON_MAP[icon]} />
+			)}
 		</div>
 	</motion.a>
 );
 
 type DownloadButtonProps = {
+	/** Use the brighter palette, to lead a row of otherwise equal buttons. */
+	accent?: boolean;
 	caption?: string;
 	delay?: number;
 	href: string;

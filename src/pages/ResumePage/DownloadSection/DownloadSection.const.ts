@@ -11,14 +11,14 @@ export const HERO_DOWNLOAD = {
 
 export const SECONDARY_DOWNLOADS = [
 	{
-		caption: '(The one I have to use)',
+		accent: true,
 		href: '/travis-hoki-resume.pdf',
-		icon: 'faLink' as const,
+		icon: 'svgIconPdf' as const,
 		linkTitle: 'Travis Hoki Resume (pdf)',
 		text: '.pdf',
 	},
 	{
-		caption: '(The one that may be required)',
+		accent: false,
 		href: '/travis-hoki-resume.docx',
 		icon: 'faDownload' as const,
 		linkTitle: 'Travis Hoki Resume (docx)',

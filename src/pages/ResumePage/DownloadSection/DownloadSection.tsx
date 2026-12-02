@@ -27,11 +27,11 @@ export const DownloadSection = () => (
 			*/}
 			<div className={styles.secondaryRow}>
 				{SECONDARY_DOWNLOADS.map(
-					({ caption, href, icon, linkTitle, text }, index) => (
+					({ accent, href, icon, linkTitle, text }, index) => (
 						<DownloadButton
 							key={href}
-							caption={caption}
-							delay={(index + 1) * STAGGER_SECONDS}
+							accent={accent}
+							delay={index * STAGGER_SECONDS}
 							href={href}
 							icon={icon}
 							text={text}

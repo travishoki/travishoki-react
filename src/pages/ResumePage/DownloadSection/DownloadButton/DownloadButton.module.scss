@@ -108,4 +108,19 @@ $secondary-height: 56px;
 			margin-bottom: 2px;
 		}
 	}
+
+	// Last, so it wins over the size variants above: these selectors carry the
+	// same specificity, so source order is what decides the palette.
+	&.accent {
+		color: $secondary-four;
+
+		.buttonText {
+			background: $secondary-one;
+		}
+
+		.icon {
+			background: $secondary-two;
+			color: $secondary-four;
+		}
+	}
 }
