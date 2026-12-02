@@ -52,7 +52,7 @@ export const Uvu = () => (
 						src={ImgUvuGraduation}
 						srcLargeDimensions={[LARGE_WIDTH, LARGE_HEIGHT]}
 					/>
-					<ImageCaption>(College graduation with my wife.)</ImageCaption>
+					<ImageCaption>College graduation with my wife</ImageCaption>
 				</Panel>
 			</Panels>
 		</div>

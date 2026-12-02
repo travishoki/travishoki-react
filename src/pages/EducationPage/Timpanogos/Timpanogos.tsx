@@ -50,7 +50,7 @@ export const Timpanogos = () => (
 						src={ImgTimpanogosGraduation}
 					/>
 					<ImageCaption>
-						(High School graduation with girlfriend at the time, eventual wife.)
+						High school graduation with my girlfriend at the time, now my wife
 					</ImageCaption>
 				</Panel>
 			</Panels>
