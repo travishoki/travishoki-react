@@ -159,7 +159,7 @@ module.exports = {
 		meta: 'travishoki.com',
 		href: 'https://travishoki.com',
 		stack: 'React, TypeScript, Vite, Storybook, Jest/Vitest',
-		desc: 'Check out my portfolio to see this work in detail: case studies, screenshots, and write-ups for the projects above plus 20+ more from across my career.',
+		desc: 'Check out my portfolio for write-ups on 45 projects from across my career, each with screenshots, the tech behind it, what I contributed, and what I took away from it.',
 	},
 
 	education: [
