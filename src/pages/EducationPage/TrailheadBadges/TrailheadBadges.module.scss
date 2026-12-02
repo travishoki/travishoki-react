@@ -50,8 +50,14 @@
 	}
 }
 
+// The size has to be set on the anchor itself: the global `p, a, li` rule is
+// 16px and beats a font-size set on this paragraph, so the 14px that used to
+// sit here never reached the link.
 .seeMore {
-	font-size: 14px;
 	margin: 10px 0 0;
 	text-align: center;
+
+	a {
+		font-size: 14px;
+	}
 }
