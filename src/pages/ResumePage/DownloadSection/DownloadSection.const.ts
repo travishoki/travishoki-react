@@ -13,7 +13,7 @@ export const SECONDARY_DOWNLOADS = [
 	{
 		accent: true,
 		href: '/travis-hoki-resume.pdf',
-		icon: 'svgIconPdf' as const,
+		icon: 'faDownload' as const,
 		linkTitle: 'Travis Hoki Resume (pdf)',
 		text: '.pdf',
 	},
