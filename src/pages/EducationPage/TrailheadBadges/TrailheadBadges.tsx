@@ -24,7 +24,7 @@ export const TrailheadBadges = () => (
 			</ul>
 			<p className={styles.seeMore}>
 				<ExternalLink href={TRAILBLAZER_PROFILE_URL} title="Trailblazer">
-					View Travis&apos; Full Trailblazer Account
+					View My Full Trailblazer Account
 				</ExternalLink>
 			</p>
 		</div>
