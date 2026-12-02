@@ -100,7 +100,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		imgLarge: ImgSkateboard,
 		imgLargeDimensions: [2048, 1367],
 		imgSmall: ImgSkateboardSmall,
-		video: 'videos/skate-clip.MP4',
+		video: 'videos/skate-clip.mp4',
 	},
 	{
 		title: 'Wife',

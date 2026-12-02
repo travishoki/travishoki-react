@@ -4,7 +4,7 @@ import { getAvailableFrame, getContainedSize, Size } from './Video.helpers';
 
 import styles from './Video.module.scss';
 
-const VIDEO_SRC = '/videos/fail-montage.MP4';
+const VIDEO_SRC = '/videos/fail-montage.mp4';
 
 const NATURAL_WIDTH = 1920;
 const NATURAL_HEIGHT = 1080;
