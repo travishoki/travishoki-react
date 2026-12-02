@@ -2,7 +2,7 @@ import React from 'react';
 
 import { DownloadButton } from './DownloadButton/DownloadButton';
 import {
-	HERO_DOWNLOAD,
+	// HERO_DOWNLOAD,
 	SECONDARY_DOWNLOADS,
 	STAGGER_SECONDS,
 } from './DownloadSection.const';
@@ -12,6 +12,7 @@ import styles from './DownloadSection.module.scss';
 export const DownloadSection = () => (
 	<section className="primary-two">
 		<div className={styles.resumeButtons}>
+			{/*
 			<div className={styles.heroRow}>
 				<DownloadButton
 					caption={HERO_DOWNLOAD.caption}
@@ -23,6 +24,7 @@ export const DownloadSection = () => (
 					title={HERO_DOWNLOAD.linkTitle}
 				/>
 			</div>
+			*/}
 			<div className={styles.secondaryRow}>
 				{SECONDARY_DOWNLOADS.map(
 					({ caption, href, icon, linkTitle, text }, index) => (
