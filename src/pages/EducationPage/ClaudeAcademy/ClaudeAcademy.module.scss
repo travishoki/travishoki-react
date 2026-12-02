@@ -63,11 +63,14 @@ $image-size: 100px;
 // Stacks the title over the certificate icon. The title sits in its own
 // anchor so the icon can be a sibling link rather than a nested one, and
 // stacking keeps the title centred on the badge rather than offset by the
-// icon sharing its line.
+// icon sharing its line. It grows to fill the cell, which the list stretches
+// to the tallest badge, so the icon can be pinned to the bottom: otherwise a
+// title that wraps to two lines drops its own icon a line below the others.
 .titleRow {
 	align-items: center;
 	display: flex;
 	flex-direction: column;
+	flex-grow: 1;
 	gap: 6px;
 	margin: 4px 0 0;
 }
@@ -93,6 +96,9 @@ $image-size: 100px;
 	display: flex;
 	flex-shrink: 0;
 	font-size: 18px;
+	// Bottom of the cell, so icons stay in a row across badges whose titles
+	// wrap to different numbers of lines.
+	margin-top: auto;
 
 	&:hover,
 	&:focus-visible {

@@ -13,4 +13,9 @@ export const CLAUDE_ACADEMY_BADGES: ClaudeAcademyBadgeData[] = [
 		badgeId: 'claude-academy-badge-claude-code-101',
 		courseId: 'claude-code-101',
 	},
+	{
+		title: 'Claude Code in Action',
+		badgeId: 'claude-academy-badge-claude-code-in-action',
+		courseId: 'claude-code-in-action',
+	},
 ];

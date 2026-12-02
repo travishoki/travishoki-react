@@ -11,7 +11,7 @@ export const TRAILHEAD_BADGE_IMAGE_BASE_URL =
 	'https://res.cloudinary.com/hy4kyit2a/f_auto/fl_lossy/q_70/learn/modules';
 
 // Claude Academy badge art and its certificate both live in `public/certificates/`,
-// named `<badgeId>.jpg` and `<badgeId>.pdf`.
+// named `<badgeId>.png` and `<badgeId>.pdf`.
 export const CERTIFICATE_BASE_PATH = '/certificates';
 
 // Each Claude Academy course page is this base plus its `courseId`.
