@@ -66,7 +66,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		imgLarge: ImgChildrensBook,
 		imgLargeDimensions: [960, 1200],
 		imgSmall: ImgChildrensBookSmall,
-		video: 'videos/you-should-always-skateboard.mp4',
+		video: '/videos/you-should-always-skateboard.mp4',
 	},
 	{
 		title: 'Standup Comedy',
@@ -82,7 +82,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		imgLarge: ImgStandupComedy,
 		imgLargeDimensions: [1440, 1440],
 		imgSmall: ImgStandupComedySmall,
-		video: 'videos/standup-comedy.mp4',
+		video: '/videos/standup-comedy.mp4',
 	},
 	{
 		title: 'Doggo',
@@ -100,7 +100,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		imgLarge: ImgSkateboard,
 		imgLargeDimensions: [2048, 1367],
 		imgSmall: ImgSkateboardSmall,
-		video: 'videos/skate-clip.mp4',
+		video: '/videos/skate-clip.mp4',
 	},
 	{
 		title: 'Wife',
@@ -133,7 +133,7 @@ export const ABOUT_PAGE_DATA: AboutType[] = [
 		imgLarge: ImgBreakdance,
 		imgLargeDimensions: [620, 413],
 		imgSmall: ImgBreakdanceSmall,
-		video: 'videos/green-man.mp4',
+		video: '/videos/green-man.mp4',
 	},
 	{
 		title: 'Ballroom Dance',
