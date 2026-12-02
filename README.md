@@ -1,7 +1,7 @@
 # Travis Hoki
 
-Resume/Portfolio website
-[travishoki.com](https://travishoki.com/)
+[TravisHoki.com](https://travishoki.com/) is my portfolio website: my current resume and
+samples of projects that I have taken part in. Built with React and TypeScript.
 
 ![The travishoki.com home page](docs/screenshot.png)
 
