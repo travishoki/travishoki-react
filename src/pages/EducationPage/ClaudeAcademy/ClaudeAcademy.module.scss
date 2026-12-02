@@ -65,10 +65,10 @@ $image-size: 100px;
 // The title and the certificate icon sit side by side. They are separate
 // anchors because one link cannot nest inside another, and centring the row
 // as a whole keeps the pair centred under the badge art. Titles wrap to
-// different numbers of lines, so the icon centres against the title block
-// rather than against its first line.
+// different numbers of lines, and the icon stays level with the first of them
+// so that it sits in a row across badges whatever their titles do.
 .titleRow {
-	align-items: center;
+	align-items: flex-start;
 	display: flex;
 	gap: 6px;
 	justify-content: center;
