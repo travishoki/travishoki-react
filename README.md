@@ -3,6 +3,8 @@
 Resume/Portfolio website
 [travishoki.com](https://travishoki.com/)
 
+![The travishoki.com home page](docs/screenshot.png)
+
 ## Setup
 
 `nvm use`
