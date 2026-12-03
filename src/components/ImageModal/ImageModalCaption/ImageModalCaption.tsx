@@ -3,9 +3,12 @@ import React, { useState } from 'react';
 import { ButtonHide } from './ButtonHide/ButtonHide';
 import { ButtonShow } from './ButtonShow/ButtonShow';
 
-import styles from './ImageCaption.module.scss';
+import styles from './ImageModalCaption.module.scss';
 
-export const ImageCaption = ({ children, size = 'sm' }: ImageCaptionProps) => {
+export const ImageModalCaption = ({
+	children,
+	size = 'sm',
+}: ImageModalCaptionProps) => {
 	const [visible, setVisible] = useState(true);
 
 	const isSmall = size === 'sm';
@@ -22,7 +25,7 @@ export const ImageCaption = ({ children, size = 'sm' }: ImageCaptionProps) => {
 	);
 };
 
-type ImageCaptionProps = {
+type ImageModalCaptionProps = {
 	children: React.ReactNode;
 	size?: 'sm' | 'lg';
 };

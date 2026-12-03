@@ -3,12 +3,12 @@ import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
 
 import { CloseButton } from '~components/ImageModal/CloseButton/CloseButton';
-import { ImageCaption } from '~components/ImageModal/ImageCaption/ImageCaption';
 import { getDimensions } from '~components/ImageModal/ImageModal.helpers';
 import {
 	useCloseOnEscape,
 	useScrollLock,
 } from '~components/ImageModal/ImageModal.hooks';
+import { ImageModalCaption } from '~components/ImageModal/ImageModalCaption/ImageModalCaption';
 import { LeftModalArrow } from '~components/ImageModal/LeftModalArrow/LeftModalArrow';
 import { RightModalArrow } from '~components/ImageModal/RightModalArrow/RightModalArrow';
 
@@ -58,7 +58,9 @@ export const ImageModal = ({
 							width,
 						}}
 					/>
-					{caption && <ImageCaption size="lg">{caption}</ImageCaption>}
+					{caption && (
+						<ImageModalCaption size="lg">{caption}</ImageModalCaption>
+					)}
 				</div>
 
 				{onNext && <RightModalArrow onClick={onNext} />}

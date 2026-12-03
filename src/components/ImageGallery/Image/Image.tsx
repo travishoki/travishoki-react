@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import classNames from 'classnames';
 
 import { GalleryImage } from '~components/ImageGallery/types';
-import { ImageCaption } from '~components/ImageModal/ImageCaption/ImageCaption';
+import { ImageModalCaption } from '~components/ImageModal/ImageModalCaption/ImageModalCaption';
 import { OverlayWithIcon } from '~components/OverlayWithIcon/OverlayWithIcon';
 
 import styles from './Image.module.scss';
@@ -42,7 +42,7 @@ export const Image = ({
 				onLoad={onLoad}
 				src={filename}
 			/>
-			{caption && <ImageCaption>{caption}</ImageCaption>}
+			{caption && <ImageModalCaption>{caption}</ImageModalCaption>}
 		</div>
 	);
 };
