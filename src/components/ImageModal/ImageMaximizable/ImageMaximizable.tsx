@@ -15,6 +15,7 @@ export const ImageMaximizable = ({
 	className,
 	dimensions,
 	imageClassName,
+	loading = 'lazy',
 	setDimensions,
 	src,
 	srcLarge,
@@ -54,6 +55,7 @@ export const ImageMaximizable = ({
 					alt={alt}
 					className={imageClassName}
 					height={height}
+					loading={loading}
 					onLoad={onLoad}
 					src={src}
 					width={width}
@@ -69,6 +71,12 @@ type ImageMaximizableProps = {
 	className?: string;
 	dimensions: number[];
 	imageClassName?: string;
+	/**
+	 * Most of these sit well down a page, in the About list or the Education
+	 * sections, so they default to lazy. Pass `eager` for one at the top of a
+	 * page, where deferring it only delays what the visitor came to see.
+	 */
+	loading?: 'eager' | 'lazy';
 	setDimensions?: (size: number[]) => void;
 	src: string;
 	srcLarge?: string;

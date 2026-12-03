@@ -13,6 +13,7 @@ export const CoverImage = () => (
 		alt="Fight For Your Dreams"
 		className={styles.coverImage}
 		dimensions={[SMALL_WIDTH, SMALL_HEIGHT]}
+		loading="eager"
 		src={ImgKaytlinTravis}
 	/>
 );

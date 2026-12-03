@@ -17,7 +17,12 @@ export const ProjectImageOverlay = ({
 		<Link to={`${projectLink}/${itemKey}`}>
 			<div className={styles.projectImageOverlayInner}>
 				<div className={styles.projectImageOverlayContent}>
-					<img alt={company} className="mb-2" src={CLIENT_LOGOS[companySlug]} />
+					<img
+						alt={company}
+						className="mb-2"
+						loading="lazy"
+						src={CLIENT_LOGOS[companySlug]}
+					/>
 					<ProjectLink />
 				</div>
 				<div className={styles.projectImageOverlayOverlay} />

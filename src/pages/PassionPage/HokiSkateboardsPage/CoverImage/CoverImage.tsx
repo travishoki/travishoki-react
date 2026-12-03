@@ -17,6 +17,7 @@ export const CoverImage = () => (
 		alt="Hoki Skateboards"
 		className={styles.coverImage}
 		dimensions={[SMALL_WIDTH, SMALL_HEIGHT]}
+		loading="eager"
 		src={ImgHokiSkateboardsSmall}
 		srcLarge={ImgHokiSkateboards}
 		srcLargeDimensions={[LARGE_WIDTH, LARGE_HEIGHT]}

@@ -14,6 +14,7 @@ export const AffiliatedCompany = ({
 			<img
 				alt={`${affiliatedCompany.title} Logo`}
 				className="round"
+				loading="lazy"
 				src={affiliatedCompany.img}
 			/>
 			<p>{affiliatedCompany.title}</p>

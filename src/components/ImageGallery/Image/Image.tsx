@@ -38,6 +38,7 @@ export const Image = ({
 			<img
 				alt={alt}
 				className={classNames(styles.image, !square && styles.imageRect)}
+				loading="lazy"
 				onLoad={onLoad}
 				src={filename}
 			/>

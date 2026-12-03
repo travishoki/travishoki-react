@@ -36,6 +36,7 @@ export const ExperienceItem = ({
 						'round',
 						styles.experienceImage,
 					)}
+					loading="lazy"
 					src={img}
 				/>
 			</DivMaybeAnimateScale>

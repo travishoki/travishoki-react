@@ -30,6 +30,7 @@ export const VideoButton = ({
 				<img
 					alt="Video thumbnail"
 					className={styles.videoButtonImage}
+					loading="lazy"
 					src={src}
 				/>
 			</div>

@@ -34,6 +34,7 @@ export const ProjectImage = ({
 				alt={imgAlt}
 				className={styles.img}
 				height={250}
+				loading="lazy"
 				onError={handleThumbnailError}
 				src={websiteThumbnailSrc(itemKey)}
 				width={250}

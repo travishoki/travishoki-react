@@ -40,6 +40,7 @@ export const ProjectContent = ({ project }: ProjectContentProps) => {
 						<ImageMaximizable
 							alt={images[0].alt}
 							dimensions={dimensions}
+							loading="eager"
 							setDimensions={setDimensions}
 							src={images[0].filename}
 						/>

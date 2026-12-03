@@ -21,6 +21,7 @@ export const TechCatalogueIcon = ({
 				[styles.rounded]: !circle,
 				[styles.blackAndWhite]: legacy,
 			})}
+			loading="lazy"
 			src={src}
 		/>
 	);
