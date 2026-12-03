@@ -33,7 +33,7 @@ export const HowItsMadeList = () => {
 						Unit tested with <Link.Jest />
 					</li>
 					<li>
-						<Link.Eslint /> and <Link.Prettier /> for consistent coding style
+						<Link.ESLint /> and <Link.Prettier /> for consistent coding style
 					</li>
 					<li>
 						<Link.Stylelint /> for consistent CSS style

@@ -44,9 +44,9 @@ export const FontAwesome = () => (
 	</ItemLink>
 );
 
-export const Eslint = () => (
-	<ItemLink href="https://eslint.org" title="Eslint">
-		Eslint
+export const ESLint = () => (
+	<ItemLink href="https://eslint.org" title="ESLint">
+		ESLint
 	</ItemLink>
 );
 
