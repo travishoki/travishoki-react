@@ -67,6 +67,8 @@ storybook-static
 job-applications/content.js
 job-applications/job-description.md
 job-applications/applications-custom/
+# Reports built from personal email by the job-email-report scheduled task.
+job-applications/job-reports/
 
 # Video files are served from media/videos/ in dev and uploaded to the server
 # by hand, so they never enter the build. The *.mp4 rule above covers them.
