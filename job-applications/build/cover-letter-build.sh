@@ -56,6 +56,7 @@ if [ "${#RESUME_PDFS[@]}" -eq 1 ]; then
 	APP="$OUT_DIR/travis-hoki-application-${NAME}.pdf"
 	node merge-pdf.js "$OUT_DIR/$BASE.pdf" "${RESUME_PDFS[0]}" "$APP" "$COMPANY"
 	echo "Built $NAME/$(basename "$APP")"
+	open -a "Google Chrome" "$APP" || echo "note: could not open $APP in Chrome." >&2
 elif [ "${#RESUME_PDFS[@]}" -eq 0 ]; then
 	echo "note: no resume PDF found in $NAME/ yet, skipped the combined application PDF." >&2
 else

@@ -100,7 +100,8 @@ never modified. Build a specific date with `DATE=2026-09-01 bash build/build.sh`
 
    This also **automatically produces the combined application PDF**
    (`travis-hoki-application-<NAME>.pdf`, cover letter first, then resume)
-   whenever exactly one resume PDF is already sitting in that folder. Always
+   whenever exactly one resume PDF is already sitting in that folder, and
+   opens that combined PDF in Google Chrome for review. Always
    deliver all three files (resume, cover letter, combined) for a job
    application, most application forms only accept one upload and have no
    separate cover-letter field.
