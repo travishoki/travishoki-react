@@ -9,6 +9,11 @@ export type ClaudeAcademyBadgeData = {
 // the Claude Academy course base URL.
 export const CLAUDE_ACADEMY_BADGES: ClaudeAcademyBadgeData[] = [
 	{
+		title: 'Claude 101',
+		badgeId: 'claude-academy-badge-claude-101',
+		courseId: 'claude-101',
+	},
+	{
 		title: 'Claude Code 101',
 		badgeId: 'claude-academy-badge-claude-code-101',
 		courseId: 'claude-code-101',
