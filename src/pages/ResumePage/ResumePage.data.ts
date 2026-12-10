@@ -7,6 +7,8 @@ import {
 	CSS,
 	CURSOR_AI,
 	DJANGO,
+	FIREBASE,
+	FIRESTORE,
 	HANDLEBARS_JS,
 	HTML,
 	JAVASCRIPT,
@@ -16,12 +18,17 @@ import {
 	POSTGRESQL,
 	PYTHON,
 	REACT_JS,
+	REACT_NATIVE,
 	REDUX,
 	SQL,
+	STORYBOOK,
+	STRIPE,
 	TechKey,
 	TYPESCRIPT,
+	WOO_COMMERCE,
 	WORDPRESS,
 } from '~const/Tech.const';
+import ImgHokiSkateboards from '~images/clients/hoki-skateboards.jpg';
 import ImgAcademyOfBallet from '~images/experience/academy-of-ballet.png';
 import ImgAllAm from '~images/experience/all-american-sod-farms.png';
 import ImgBedBathAndBeyond from '~images/experience/bed-bath-and-beyond.png';
@@ -36,6 +43,34 @@ import ImgWendys from '~images/experience/wendys.png';
 import ImgXant from '~images/experience/xant.png';
 
 export const RESUME_DATA: ResumeDataType[] = [
+	{
+		title: 'Hoki Skateboards',
+		dateEnd: 'Present',
+		dateStart: 'Sept. 2018',
+		description:
+			'My own skater-owned brand: skateboards, apparel, a self-published children\u2019s book, and a mobile game. I do the engineering, the design, and the illustration, and it is where I try new tools first.',
+		img: ImgHokiSkateboards,
+		position: 'Founder',
+		tasks: [
+			'Designed the brand and built hokiskateboards.com on a custom WordPress theme, with WooCommerce and Stripe running the catalog, cart, and checkout.',
+			'Designed, illustrated, and built a kids\u2019 skateboarding game in React Native and TypeScript, shipped to both the Apple App Store and Google Play from a single codebase. React Native Game Engine and Matter.js handle physics, Firebase Authentication and Firestore back accounts and saved progress.',
+			'Wrote and illustrated the children\u2019s book \u201cYou Should Always Skateboard\u201d, and drew every character, board graphic, and background in the app.',
+		],
+		techs: [
+			REACT_NATIVE,
+			REACT_JS,
+			TYPESCRIPT,
+			FIREBASE,
+			FIRESTORE,
+			JEST,
+			STORYBOOK,
+			WORDPRESS,
+			WOO_COMMERCE,
+			STRIPE,
+			PHP,
+			JQUERY,
+		],
+	},
 	{
 		title: 'Salesforce',
 		affiliatedCompany: {
