@@ -50,7 +50,7 @@ export const RESUME_DATA: ResumeDataType[] = [
 		description:
 			'My own skater-owned brand: skateboards, apparel, a self-published children\u2019s book, and a mobile game. I do the engineering, the design, and the illustration, and it is where I try new tools first.',
 		img: ImgHokiSkateboards,
-		position: 'Founder',
+		position: 'Founder, CTO',
 		tasks: [
 			'Designed the brand and built hokiskateboards.com on a custom WordPress theme, with WooCommerce and Stripe running the catalog, cart, and checkout.',
 			'Designed, illustrated, and built a kids\u2019 skateboarding game in React Native and TypeScript, shipped to both the Apple App Store and Google Play from a single codebase. React Native Game Engine and Matter.js handle physics, Firebase Authentication and Firestore back accounts and saved progress.',
