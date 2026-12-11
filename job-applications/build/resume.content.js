@@ -138,11 +138,11 @@ module.exports = {
 			desc: 'A safe-foods catalog built for my son, who has food avoidance issues. Integrated Claude via the Anthropic SDK (@anthropic-ai/sdk) so users filter the collection in plain English. “Easy breakfast ideas” resolves to category, difficulty, sort order, and keyword filters at once. Prompt engineering enforces schema-validated JSON, so ambiguous output degrades gracefully rather than breaking the UI. Also implemented scored fuzzy search.',
 		},
 		{
-			name: 'Hoki Skateboards',
-			meta: 'hokiskateboards.com',
-			href: 'https://hokiskateboards.com/',
-			stack: 'React Native, TypeScript, Firebase, PHP, WordPress, WooCommerce, Stripe',
-			desc: 'Storefront on a custom WordPress theme, with WooCommerce and Stripe handling retail and checkout. Also designed, illustrated, and built the mobile game, one React Native codebase shipped to the Apple App Store and Google Play Store.',
+			name: 'Hoki Skateboards App',
+			meta: 'hokiskateboards.com/app',
+			href: 'https://www.hokiskateboards.com/app/',
+			stack: 'React Native, TypeScript, React Native Game Engine, Matter.js, Firebase',
+			desc: 'Designed, illustrated, and built a mobile game in React Native, shipping one codebase to iOS and Android as real native UI. Published on the Apple App Store and Google Play Store.',
 			descLinks: [
 				{
 					phrase: 'Apple App Store',
