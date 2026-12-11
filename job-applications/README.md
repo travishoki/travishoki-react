@@ -31,10 +31,10 @@ travishoki-react/
     └── applications-custom/            LOCAL ONLY, gitignored: nothing in here is versioned
         └── 2026-08-27-Acme/            one job application, everything together
             ├── resume.content.acme.js          the tailored resume source
-            ├── travis-hoki-resume-2026-08-27-Acme.docx
-            ├── travis-hoki-resume-2026-08-27-Acme.pdf
-            ├── travis-hoki-cover-letter-2026-08-27-Acme.pdf
-            └── travis-hoki-application-2026-08-27-Acme.pdf   (cover letter + resume, one PDF)
+            ├── travis-hoki-resume-Acme-2026-08-27.docx
+            ├── travis-hoki-resume-Acme-2026-08-27.pdf
+            ├── travis-hoki-cover-letter-Acme-2026-08-27.pdf
+            └── travis-hoki-application-Acme-2026-08-27.pdf   (cover letter + resume, one PDF)
 ```
 
 The build scripts decide where output goes from `NAME`: a plain date
@@ -99,16 +99,19 @@ never modified. Build a specific date with `DATE=2026-09-01 bash build/build.sh`
    ```
 
    This also **automatically produces the combined application PDF**
-   (`travis-hoki-application-<NAME>.pdf`, cover letter first, then resume)
+   (`travis-hoki-application-<Company>-<date>.pdf`, cover letter first, then resume)
    whenever exactly one resume PDF is already sitting in that folder, and
    opens that combined PDF in Google Chrome for review. Always
    deliver all three files (resume, cover letter, combined) for a job
    application, most application forms only accept one upload and have no
    separate cover-letter field.
 
-Both the cover letter and the combined PDF are named `travis-hoki-cover-letter-<NAME>.pdf`
-and `travis-hoki-application-<NAME>.pdf`, the same `NAME` as the resume, so
-all three files in a folder sort and pair together at a glance. The company
+File names put the company before the date, so a recruiter sees the company
+first: `NAME=2026-09-01-Acme` gives `travis-hoki-resume-Acme-2026-09-01.pdf`,
+`travis-hoki-cover-letter-Acme-2026-09-01.pdf` and
+`travis-hoki-application-Acme-2026-09-01.pdf`, so all three files in a folder
+pair together at a glance. The folder keeps the date first so folders sort
+chronologically, and plain-dated master builds are unchanged. The company
 slug parsed from `job-description.md` is only used for the PDF's internal
 title metadata and the `${company}` interpolation in section headings, not
 for filenames.

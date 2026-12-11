@@ -4,7 +4,7 @@
 #   bash build.sh                                    -> writes ../applications-master/<today>/travis-hoki-resume-<today>.{docx,pdf}
 #   DATE=2026-09-01 bash build.sh                     -> writes ../2026-09-01/...
 #   NAME=2026-09-01-Acme CONTENT_FILE=../applications-custom/2026-09-01-Acme/resume.content.acme.js bash build.sh
-#                                                      -> writes ../applications-custom/2026-09-01-Acme/travis-hoki-resume-2026-09-01-Acme.{docx,pdf}
+#                                                      -> writes ../applications-custom/2026-09-01-Acme/travis-hoki-resume-Acme-2026-09-01.{docx,pdf}
 #                                                         from a tailored content file instead of the master
 #
 # NAME overrides DATE for the output folder/filename (for company-tailored
@@ -26,7 +26,15 @@ if [[ "$NAME" =~ ^[0-9]{4}-[0-9]{2}(-[0-9]{2})?$ ]]; then
 else
 	OUT_DIR="$(cd .. && pwd)/applications-custom/$NAME"
 fi
-BASE="travis-hoki-resume-${NAME}"
+# Company builds put the company before the date in file names
+# (2026-09-01-Acme -> travis-hoki-resume-Acme-2026-09-01), so a recruiter
+# sees the company first. The folder keeps the date first for sorting.
+if [[ "$NAME" =~ ^([0-9]{4}-[0-9]{2}-[0-9]{2})-(.+)$ ]]; then
+	FILE_TAG="${BASH_REMATCH[2]}-${BASH_REMATCH[1]}"
+else
+	FILE_TAG="$NAME"
+fi
+BASE="travis-hoki-resume-${FILE_TAG}"
 CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 CONTENT_FILE="${CONTENT_FILE:-./resume.content.js}"
 

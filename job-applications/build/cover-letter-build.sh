@@ -3,7 +3,7 @@
 # the same application if one is already sitting in the same dated folder.
 #
 #   bash build/cover-letter-build.sh                    -> writes ../applications-master/<today>/travis-hoki-cover-letter-<today>.pdf
-#   NAME=2026-09-01-Acme bash build/cover-letter-build.sh -> writes ../applications-custom/2026-09-01-Acme/travis-hoki-cover-letter-2026-09-01-Acme.pdf
+#   NAME=2026-09-01-Acme bash build/cover-letter-build.sh -> writes ../applications-custom/2026-09-01-Acme/travis-hoki-cover-letter-Acme-2026-09-01.pdf
 #
 # NAME should match the NAME used for the resume build (build.sh) for this
 # same application, so both land in the same folder alongside each other. A
@@ -29,7 +29,13 @@ if [[ "$NAME" =~ ^[0-9]{4}-[0-9]{2}(-[0-9]{2})?$ ]]; then
 else
 	OUT_DIR="$ROOT/applications-custom/$NAME"
 fi
-BASE="travis-hoki-cover-letter-${NAME}"
+# Same file naming as build.sh: company before the date for company builds.
+if [[ "$NAME" =~ ^([0-9]{4}-[0-9]{2}-[0-9]{2})-(.+)$ ]]; then
+	FILE_TAG="${BASH_REMATCH[2]}-${BASH_REMATCH[1]}"
+else
+	FILE_TAG="$NAME"
+fi
+BASE="travis-hoki-cover-letter-${FILE_TAG}"
 mkdir -p "$OUT_DIR"
 
 TMP="$(mktemp -d)"
@@ -53,7 +59,7 @@ shopt -s nullglob
 RESUME_PDFS=("$OUT_DIR"/travis-hoki-resume-*.pdf)
 shopt -u nullglob
 if [ "${#RESUME_PDFS[@]}" -eq 1 ]; then
-	APP="$OUT_DIR/travis-hoki-application-${NAME}.pdf"
+	APP="$OUT_DIR/travis-hoki-application-${FILE_TAG}.pdf"
 	node merge-pdf.js "$OUT_DIR/$BASE.pdf" "${RESUME_PDFS[0]}" "$APP" "$COMPANY"
 	echo "Built $NAME/$(basename "$APP")"
 	open -a "Google Chrome" "$APP" || echo "note: could not open $APP in Chrome." >&2
