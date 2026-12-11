@@ -38,6 +38,17 @@ module.exports = {
 
 	jobs: [
 		{
+			position: 'Founder, CTO',
+			company: 'Hoki Skateboards',
+			dates: 'Sept. 2018 – Present',
+			note: 'My own skater-owned brand, run alongside full-time roles. Where I try new tools first.',
+			bullets: [
+				'Own every technical decision: the WordPress and WooCommerce storefront with Stripe checkout, the React Native mobile game, and the Firebase Authentication and Firestore services behind it.',
+				'Design and illustrate the brand myself: deck graphics, every character and background in the game, and the children’s book.',
+				'Run the retail side end to end, including packing and shipping board orders by hand.',
+			],
+		},
+		{
 			position: 'Senior Member of the Technical Staff (Senior Software Engineer)',
 			company: 'Salesforce',
 			dates: 'Mar. 2024 – May 2026',
@@ -55,7 +66,7 @@ module.exports = {
 			dates: 'Aug. 2021 – Mar. 2024',
 			note: 'Built core platform infrastructure at the startup, through to acquisition.',
 			bullets: [
-				'Helped build the frontend internationalization infrastructure from the ground up and migrated hardcoded strings across the application. Launched the product in multiple new languages and locales, supporting a major expansion priority for Spiff and Salesforce.',
+				'Helped build the frontend internationalization infrastructure from the ground up and migrated hardcoded strings across the application. Launched the product in multiple new languages and locales, a major expansion priority for Spiff and Salesforce.',
 				'Created a pseudo-localization tool that became the team’s standard pre-merge check for untranslated UI. It renders every translated string as X’s, letting any engineer spot gaps in seconds.',
 				'Wrote custom automated tooling scripts (dead-code detection, unused-export pruning, lint enforcement) that systematically drove down technical debt across the repository.',
 				'Designed a recursive component tree that renders company org hierarchies at any depth, powering team-based commission structures for enterprise accounts.',
@@ -113,9 +124,7 @@ module.exports = {
 			company: 'Enspark',
 			dates: 'Nov. 2011 – Dec. 2014',
 			bullets: [
-				'Rebuilt the company’s Learning Management System in PHP, MySQL, JavaScript, and jQuery, implementing user-account progress tracking across the eLearning catalog.',
-				'Built custom web applications and features for small-business clients, spanning design, frontend, backend, and WordPress theme development.',
-				'Produced interactive eLearning courses and marketing banners in Adobe Flash using ActionScript 3.',
+				'Rebuilt the company’s Learning Management System in PHP, MySQL, JavaScript, and jQuery with user-account progress tracking, and built custom web applications for small-business clients.',
 			],
 		},
 	],
@@ -129,18 +138,11 @@ module.exports = {
 			desc: 'A safe-foods catalog built for my son, who has food avoidance issues. Integrated Claude via the Anthropic SDK (@anthropic-ai/sdk) so users filter the collection in plain English. “Easy breakfast ideas” resolves to category, difficulty, sort order, and keyword filters at once. Prompt engineering enforces schema-validated JSON, so ambiguous output degrades gracefully rather than breaking the UI. Also implemented scored fuzzy search.',
 		},
 		{
-			name: 'Hoki Skateboards Website',
+			name: 'Hoki Skateboards',
 			meta: 'hokiskateboards.com',
 			href: 'https://hokiskateboards.com/',
-			stack: 'PHP, WordPress, WooCommerce, JavaScript, Stripe',
-			desc: 'Founded a skateboard company selling skateboards, apparel, and a self-published children’s book. Designed the brand and built the storefront on a custom WordPress theme, with WooCommerce and Stripe handling retail and checkout.',
-		},
-		{
-			name: 'Hoki Skateboards App',
-			meta: 'hokiskateboards.com/app',
-			href: 'https://www.hokiskateboards.com/app/',
-			stack: 'React Native, TypeScript, React Native Game Engine, Matter.js, Firebase',
-			desc: 'Designed, illustrated, and built a mobile game in React Native, shipping one codebase to iOS and Android as real native UI. Published on the Apple App Store and Google Play Store.',
+			stack: 'React Native, TypeScript, Firebase, PHP, WordPress, WooCommerce, Stripe',
+			desc: 'Storefront on a custom WordPress theme, with WooCommerce and Stripe handling retail and checkout. Also designed, illustrated, and built the mobile game, one React Native codebase shipped to the Apple App Store and Google Play Store.',
 			descLinks: [
 				{
 					phrase: 'Apple App Store',
