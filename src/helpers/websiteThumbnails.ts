@@ -41,6 +41,7 @@ import ImgSouthamConsulting from '~images/websites/thumbnail/southam-consulting.
 import ImgSpiffDocuments from '~images/websites/thumbnail/spiff-documents.jpg';
 import ImgSpiffTeamHierarchy from '~images/websites/thumbnail/spiff-team-hierarchy.jpg';
 import ImgSpiffTranslations from '~images/websites/thumbnail/spiff-translations.jpg';
+import ImgSvelteDrone from '~images/websites/thumbnail/svelte-drone.jpg';
 import ImgThePuttingTour from '~images/websites/thumbnail/the-putting-tour.jpg';
 import ImgTrulyLindseyPhotography from '~images/websites/thumbnail/truly-lindsey-photography.jpg';
 import ImgUtahCasa from '~images/websites/thumbnail/utah-casa.jpg';
@@ -96,6 +97,7 @@ const THUMBNAILS: Record<string, string> = {
 	'spiff-documents': ImgSpiffDocuments,
 	'spiff-team-hierarchy': ImgSpiffTeamHierarchy,
 	'spiff-translations': ImgSpiffTranslations,
+	'svelte-drone': ImgSvelteDrone,
 	'the-putting-tour': ImgThePuttingTour,
 	'truly-lindsey-photography': ImgTrulyLindseyPhotography,
 	'utah-casa': ImgUtahCasa,

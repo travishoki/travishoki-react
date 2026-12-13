@@ -39,8 +39,11 @@ import ImgScss from '~images/icons/tech-icons/sass.jpg';
 import ImgSql from '~images/icons/tech-icons/sql.jpg';
 import ImgStorybook from '~images/icons/tech-icons/storybook.jpg';
 import ImgStripe from '~images/icons/tech-icons/stripe.jpg';
+import ImgSvelte from '~images/icons/tech-icons/svelte.jpg';
+import ImgTailwindCss from '~images/icons/tech-icons/tailwind-css.jpg';
 import ImgTypescript from '~images/icons/tech-icons/typescript.jpg';
 import ImgVite from '~images/icons/tech-icons/vite.jpg';
+import ImgVitest from '~images/icons/tech-icons/vitest.jpg';
 import ImgWebpack from '~images/icons/tech-icons/webpack.jpg';
 import ImgWooCommerce from '~images/icons/tech-icons/woo-commerce.jpg';
 import ImgWordpress from '~images/icons/tech-icons/wordpress.jpg';
@@ -80,8 +83,11 @@ export const SCSS = 'SCSS';
 export const SQL = 'SQL';
 export const STRIPE = 'STRIPE';
 export const STORYBOOK = 'STORYBOOK';
+export const SVELTE = 'SVELTE';
+export const TAILWIND_CSS = 'TAILWIND_CSS';
 export const TYPESCRIPT = 'TYPESCRIPT';
 export const VITE = 'VITE';
+export const VITEST = 'VITEST';
 export const WEBPACK = 'WEBPACK';
 export const WOO_COMMERCE = 'WOO_COMMERCE';
 export const WORDPRESS = 'WORDPRESS';
@@ -239,6 +245,17 @@ export const TECH: Record<string, TechInfo> = {
 	SQL: { image: ImgSql, label: 'SQL', type: TYPES.BACKEND },
 	STORYBOOK: { image: ImgStorybook, label: 'Storybook', type: TYPES.TOOL },
 	STRIPE: { image: ImgStripe, label: 'Stripe', type: TYPES.INTEGRATIONS },
+	SVELTE: {
+		image: ImgSvelte,
+		label: 'Svelte',
+		level: LEVEL.NOVICE,
+		type: TYPES.FRONTEND,
+	},
+	TAILWIND_CSS: {
+		image: ImgTailwindCss,
+		label: 'Tailwind CSS',
+		type: TYPES.FRONTEND,
+	},
 	TYPESCRIPT: {
 		image: ImgTypescript,
 		label: 'Typescript',
@@ -246,6 +263,7 @@ export const TECH: Record<string, TechInfo> = {
 		type: TYPES.FRONTEND,
 	},
 	VITE: { image: ImgVite, label: 'Vite', type: TYPES.TOOL },
+	VITEST: { image: ImgVitest, label: 'Vitest', type: TYPES.FRONTEND },
 	WEBPACK: { image: ImgWebpack, label: 'Webpack', type: TYPES.TOOL },
 	WOO_COMMERCE: {
 		image: ImgWooCommerce,

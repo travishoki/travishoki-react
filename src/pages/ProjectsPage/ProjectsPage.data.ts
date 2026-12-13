@@ -11,6 +11,56 @@ import {
 
 const PROJECTS: ProjectInput[] = [
 	{
+		itemKey: 'svelte-drone',
+		company: 'Svelte Drone',
+		contributions: [
+			'Built the whole game in a single day, start to finish.',
+			'Directed the look of the drone, the characters, the trash can and the pedestal, generated as SVGs with help from Claude and sized in LEGO bricks so every piece scales together.',
+			'Added touch controls so it still plays on a phone or tablet.',
+		],
+		description: [
+			'A small LEGO-style game. A drone flies over a line-up of job candidates, and you play the hiring manager: pick the best one, set them on the pedestal, and drop the rest in the trash.',
+			'I built it in one day to learn Svelte, and to see how much of a decade of React carries over to a framework I had never touched.',
+			'It is built desktop first, meant to be played with a keyboard on a big screen. On a phone or tablet it still works, with touch buttons standing in for the keys.',
+		],
+		gallery: [
+			Images.ImgSvelteDrone1,
+			{
+				caption:
+					'Hoki belongs on the pedestal. Everyone else goes in the trash.',
+				filename: Images.ImgSvelteDrone2,
+			},
+			{
+				caption: 'Keyboard controls: fly, dive to grab a candidate, then drop.',
+				filename: Images.ImgSvelteDrone3,
+			},
+			{
+				caption:
+					'On a phone the keys become buttons along the bottom of the screen.',
+				filename: Images.ImgSvelteDrone4,
+			},
+		],
+		learned: [
+			'My first project in Svelte. Runes put state closer to plain JavaScript than React hooks do, with no dependency arrays to keep in sync.',
+			'Measuring every SVG piece in LEGO brick units meant one number controlled the scale of the entire scene.',
+			'A decade of React transferred better than I expected. The component thinking is the same; the ceremony around it is not.',
+		],
+		live: true,
+		subtitle: 'Hiring Game',
+		techs: [
+			TECH.SVELTE,
+			TECH.TYPESCRIPT,
+			TECH.JAVASCRIPT,
+			TECH.TAILWIND_CSS,
+			TECH.CSS,
+			TECH.HTML,
+			TECH.VITE,
+			TECH.VITEST,
+			TECH.CLAUDE_CODE,
+		],
+		url: 'https://svelte-drone.travishoki.com/',
+	},
+	{
 		itemKey: 'food-cards',
 		aiIntegration: [
 			'This project has an AI-Powered Natural Language Food Filter. I integrated Claude (Anthropic\'s LLM) to let users search a food card collection using plain English instead of traditional dropdowns and form inputs. A user can type something like "easy breakfast ideas" or "difficult desserts alphabetically" and the app intelligently maps that to structured filter state, including category, difficulty, sort order, and keyword search, all at once.',

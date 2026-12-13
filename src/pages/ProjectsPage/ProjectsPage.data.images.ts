@@ -70,6 +70,10 @@ export { default as ImgSpiffTranslationsSpanish } from '../../images/websites/ga
 export { default as ImgSpiffTranslationsTableEnglish } from '../../images/websites/gallery/spiff-translations-table-english.jpg';
 export { default as ImgSpiffTranslationsTableXxx } from '../../images/websites/gallery/spiff-translations-table-xxx.jpg';
 export { default as ImgSpiffTranslationsXxx } from '../../images/websites/gallery/spiff-translations-xxx.jpg';
+export { default as ImgSvelteDrone1 } from '../../images/websites/gallery/svelte-drone-1.jpg';
+export { default as ImgSvelteDrone2 } from '../../images/websites/gallery/svelte-drone-2.jpg';
+export { default as ImgSvelteDrone3 } from '../../images/websites/gallery/svelte-drone-3.jpg';
+export { default as ImgSvelteDrone4 } from '../../images/websites/gallery/svelte-drone-4.jpg';
 export { default as ImgThePuttingTour } from '../../images/websites/gallery/the-putting-tour.jpg';
 export { default as ImgTrulyLindseyPhotography } from '../../images/websites/gallery/truly-lindsey-photography.jpg';
 export { default as ImgUtahCasa } from '../../images/websites/gallery/utah-casa.jpg';
