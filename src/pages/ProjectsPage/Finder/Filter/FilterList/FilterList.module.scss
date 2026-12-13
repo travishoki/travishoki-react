@@ -1,9 +1,10 @@
 @use 'styles' as *;
+@use '../Filter.variables' as *;
 
 .filterList {
 	background: $gray-two;
 	margin: 0;
-	max-height: 200px;
+	max-height: $filter-height * 8;
 	overflow-x: hidden;
 	overflow-y: scroll;
 	padding: 0;
