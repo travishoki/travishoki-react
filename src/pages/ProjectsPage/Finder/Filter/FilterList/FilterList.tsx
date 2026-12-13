@@ -13,9 +13,18 @@ export const FilterList = ({
 	onClearAndCloseFilter,
 	onSelectFilter,
 }: FilterItemsProps) => {
-	const matchesTerm = (item: TechKey) =>
-		filterTerm === null ||
-		item.toLowerCase().indexOf(filterTerm.toLowerCase()) > -1;
+	// The keys are screaming snake case, so the underscores come out for display.
+	const toLabel = (item: TechKey) => item.replace(/_/g, ' ');
+
+	const matchesTerm = (item: TechKey) => {
+		if (filterTerm === null) return true;
+
+		// Match what is on screen, so typing "react js" finds the row now that it
+		// no longer reads REACT_JS. Underscores still work for anyone who types one.
+		const term = filterTerm.toLowerCase().replace(/_/g, ' ');
+
+		return toLabel(item).toLowerCase().indexOf(term) > -1;
+	};
 
 	const filterListFiltered = filterList.filter(matchesTerm);
 	const featuredFiltered = featuredList.filter(matchesTerm);
@@ -44,7 +53,7 @@ export const FilterList = ({
 						<ItemContent
 							key={`featured-${item}`}
 							className={styles.listOption}
-							label={item}
+							label={toLabel(item)}
 							onClick={onSelectFilter}
 							techKey={item}
 						/>
@@ -58,7 +67,7 @@ export const FilterList = ({
 				<ItemContent
 					key={item}
 					className={styles.listOption}
-					label={item}
+					label={toLabel(item)}
 					onClick={onSelectFilter}
 					techKey={item}
 				/>
