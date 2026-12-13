@@ -43,7 +43,6 @@ import ImgSvelte from '~images/icons/tech-icons/svelte.jpg';
 import ImgTailwindCss from '~images/icons/tech-icons/tailwind-css.jpg';
 import ImgTypescript from '~images/icons/tech-icons/typescript.jpg';
 import ImgVite from '~images/icons/tech-icons/vite.jpg';
-import ImgVitest from '~images/icons/tech-icons/vitest.jpg';
 import ImgWebpack from '~images/icons/tech-icons/webpack.jpg';
 import ImgWooCommerce from '~images/icons/tech-icons/woo-commerce.jpg';
 import ImgWordpress from '~images/icons/tech-icons/wordpress.jpg';
@@ -87,7 +86,6 @@ export const SVELTE = 'SVELTE';
 export const TAILWIND_CSS = 'TAILWIND_CSS';
 export const TYPESCRIPT = 'TYPESCRIPT';
 export const VITE = 'VITE';
-export const VITEST = 'VITEST';
 export const WEBPACK = 'WEBPACK';
 export const WOO_COMMERCE = 'WOO_COMMERCE';
 export const WORDPRESS = 'WORDPRESS';
@@ -263,7 +261,6 @@ export const TECH: Record<string, TechInfo> = {
 		type: TYPES.FRONTEND,
 	},
 	VITE: { image: ImgVite, label: 'Vite', type: TYPES.TOOL },
-	VITEST: { image: ImgVitest, label: 'Vitest', type: TYPES.FRONTEND },
 	WEBPACK: { image: ImgWebpack, label: 'Webpack', type: TYPES.TOOL },
 	WOO_COMMERCE: {
 		image: ImgWooCommerce,

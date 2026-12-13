@@ -19,9 +19,11 @@ const PROJECTS: ProjectInput[] = [
 			'Added touch controls so it still plays on a phone or tablet.',
 		],
 		description: [
+			'I was looking into a job opportunity that required Svelte.js. Have I ever used Svelte? No. But does my React.js knowledge transfer over? Yes!',
 			'A small LEGO-style game. A drone flies over a line-up of job candidates, and you play the hiring manager: pick the best one, set them on the pedestal, and drop the rest in the trash.',
-			'I built it in one day to learn Svelte, and to see how much of a decade of React carries over to a framework I had never touched.',
+			'I gave myself one day dabbling in Svelte to build something and see how well my React experience carries over. It turns out quite a lot of it does!',
 			'It is built desktop first, meant to be played with a keyboard on a big screen. On a phone or tablet it still works, with touch buttons standing in for the keys.',
+			"This project is a little on the nose for where I'm at in life, but I'm OK with that, haha. It shows both personality and skill.",
 		],
 		gallery: [
 			Images.ImgSvelteDrone1,
@@ -43,7 +45,7 @@ const PROJECTS: ProjectInput[] = [
 		learned: [
 			'My first project in Svelte. Runes put state closer to plain JavaScript than React hooks do, with no dependency arrays to keep in sync.',
 			'Measuring every SVG piece in LEGO brick units meant one number controlled the scale of the entire scene.',
-			'A decade of React transferred better than I expected. The component thinking is the same; the ceremony around it is not.',
+			'A decade of React transferred better than I expected. Components work the same way; Svelte just needs less boilerplate.',
 		],
 		live: true,
 		subtitle: 'Hiring Game',
@@ -55,7 +57,6 @@ const PROJECTS: ProjectInput[] = [
 			TECH.CSS,
 			TECH.HTML,
 			TECH.VITE,
-			TECH.VITEST,
 			TECH.CLAUDE_CODE,
 		],
 		url: 'https://svelte-drone.travishoki.com/',

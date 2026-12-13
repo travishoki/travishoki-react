@@ -2,7 +2,7 @@ import { ProjectType } from '../../ProjectsPage/ProjectsPage.types';
 
 export const FEATURED_ITEM_KEYS = [
 	'hoki-skateboards-react-native-game',
-	'spiff-documents',
+	'svelte-drone',
 	'spiff-translations',
 ];
 
