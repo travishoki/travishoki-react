@@ -14,8 +14,12 @@ export const ItemContent = ({
 	techKey,
 }: ItemContentProps) => (
 	<div
-		className={classNames(styles.content, className)}
-		onClick={() => onClick && onClick(techKey)}
+		className={classNames(
+			styles.content,
+			{ [styles.clickable]: Boolean(onClick) },
+			className,
+		)}
+		onClick={onClick ? () => onClick(techKey) : undefined}
 	>
 		{techKey && techKey !== 'all' && techKey !== 'null' && (
 			<TechIcon name={techKey as TechKey} />

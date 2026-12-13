@@ -3,12 +3,15 @@
 
 .content {
 	align-items: center;
-	cursor: pointer;
 	display: flex;
 	gap: 15px;
 	height: $filter-height;
 	justify-content: flex-start;
 	padding: 0 10px;
+}
+
+.clickable {
+	cursor: pointer;
 
 	&:hover {
 		background: $gray-three;
