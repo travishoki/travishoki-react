@@ -37,6 +37,14 @@ import {
 	WORDPRESS,
 } from '../../const/Tech.const';
 
+// A shortcut to the stack worth finding first. These keys appear twice in
+// the dropdown: here, and again in the alphabetical list below them.
+export const FEATURED_FILTER_LIST: TechKey[] = [
+	REACT_JS,
+	TYPESCRIPT,
+	CLAUDE_CODE,
+];
+
 export const FILTER_LIST: TechKey[] = [
 	ACTION_SCRIPT,
 	AMP,

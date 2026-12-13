@@ -3,7 +3,7 @@ import React from 'react';
 import { Finder } from './Finder/Finder';
 import { NoResults } from './NoResults/NoResults';
 import { ProjectList } from './ProjectList/ProjectList';
-import { FILTER_LIST } from './ProjectsPage.const';
+import { FEATURED_FILTER_LIST, FILTER_LIST } from './ProjectsPage.const';
 import { useProjectFiltering } from './ProjectsPage.hooks';
 import { ViewControl } from './ViewControl/ViewControl';
 
@@ -32,6 +32,7 @@ export const ProjectsPage = () => {
 
 			<div className={styles.projectsContainer}>
 				<Finder
+					featuredList={FEATURED_FILTER_LIST}
 					filter={filter}
 					filterList={FILTER_LIST}
 					filterTerm={filterTerm}

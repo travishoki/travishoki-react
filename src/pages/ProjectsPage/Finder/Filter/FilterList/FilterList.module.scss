@@ -4,10 +4,21 @@
 .filterList {
 	background: $gray-two;
 	margin: 0;
-	max-height: $filter-height * 8;
+	max-height: $filter-height * 9;
 	overflow-x: hidden;
 	overflow-y: scroll;
 	padding: 0;
+}
+
+.sectionHeading {
+	background: $gray-five;
+	color: $gray-one;
+	font-size: 12px;
+	font-weight: bold;
+	letter-spacing: 0.08em;
+	margin: 0;
+	padding: 8px 10px;
+	text-transform: uppercase;
 }
 
 .listOption {

@@ -9,6 +9,7 @@ import { SearchForm } from './SearchForm/SearchForm';
 import styles from './Finder.module.scss';
 
 export const Finder = ({
+	featuredList,
 	filter,
 	filterList,
 	filterTerm,
@@ -45,6 +46,7 @@ export const Finder = ({
 			</p>
 
 			<Filter
+				featuredList={featuredList}
 				filter={filter}
 				filterList={filterList}
 				filterTerm={filterTerm}
@@ -69,6 +71,7 @@ export const Finder = ({
 };
 
 type FinderProps = {
+	featuredList: TechKey[];
 	filter: TechFilterType;
 	filterList: TechKey[];
 	filterTerm: TechFilterType;

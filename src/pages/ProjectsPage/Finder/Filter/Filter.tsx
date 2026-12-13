@@ -8,6 +8,7 @@ import { FilterList } from './FilterList/FilterList';
 import { FilterOpen } from './FilterOpen/FilterOpen';
 
 export const Filter = ({
+	featuredList,
 	filter,
 	filterList,
 	filterTerm,
@@ -37,6 +38,7 @@ export const Filter = ({
 					onClearAndCloseFilter={onClearAndCloseFilter}
 				/>
 				<FilterList
+					featuredList={featuredList}
 					filterList={filterList}
 					filterTerm={filterTerm}
 					onClearAndCloseFilter={onClearAndCloseFilter}
@@ -50,6 +52,7 @@ export const Filter = ({
 };
 
 type FilterProps = {
+	featuredList: TechKey[];
 	filter: TechFilterType;
 	filterList: TechKey[];
 	filterTerm: TechFilterType;
