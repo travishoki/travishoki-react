@@ -1,8 +1,9 @@
 @use 'styles' as *;
+@use '../ProjectsPage.variables' as *;
 
 .findSection {
 	margin: 20px auto;
-	max-width: 400px;
+	max-width: $finder-width;
 
 	input {
 		color: $white;

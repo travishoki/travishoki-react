@@ -1,6 +1,12 @@
+@use '../ProjectsPage.variables' as *;
+
+// Centred rather than right-aligned: the controls column is narrower than the
+// grid, so hugging either edge leaves this stranded mid-row at some widths.
+// The page's centre line is the one thing both columns share.
 .viewControls {
 	cursor: pointer;
 	font-size: 16px;
-	margin-top: 10px;
-	text-align: right;
+	margin: 10px auto 15px;
+	max-width: $finder-width;
+	text-align: center;
 }
