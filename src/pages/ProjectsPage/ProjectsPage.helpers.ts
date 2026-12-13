@@ -26,7 +26,7 @@ export const filterProjects = (
 
 	//Search
 	if (searchTerm !== '') {
-		newProjects = projects.filter((item) => {
+		newProjects = newProjects.filter((item) => {
 			const a: (keyof ProjectType)[] = [
 				'company',
 				'subtitle',
