@@ -1,8 +1,8 @@
 import React from 'react';
 
 import { faXmark } from '@fortawesome/free-solid-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import classNames from 'classnames';
+
+import { FilterContainerIcon } from '../Filter/FilterContainer/FilterContainerIcon/FilterContainerIcon';
 
 import styles from './SearchForm.module.scss';
 
@@ -12,11 +12,7 @@ export const SearchForm = ({
 	searchTerm,
 }: SearchFormProps) => (
 	<form>
-		<div
-			className={classNames(styles.inputHolder, {
-				[styles.hasSearchTerm]: searchTerm,
-			})}
-		>
+		<div className={styles.inputHolder}>
 			<input
 				className={styles.input}
 				maxLength={25}
@@ -26,7 +22,7 @@ export const SearchForm = ({
 				value={searchTerm || ''}
 			/>
 			{searchTerm && (
-				<FontAwesomeIcon icon={faXmark} onClick={onClearSearchTerm} />
+				<FilterContainerIcon icon={faXmark} onClick={onClearSearchTerm} />
 			)}
 		</div>
 	</form>

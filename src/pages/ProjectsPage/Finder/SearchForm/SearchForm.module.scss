@@ -1,34 +1,25 @@
 @use 'styles' as *;
 @use '../Filter/Filter.variables' as *;
 
-.hasSearchTerm {
-	padding-right: 30px;
+// Same row shape as FilterContainer above it: the input takes the space that is
+// left, and the clear button sits in its own square flush to the right.
+.inputHolder {
+	@include flex-center;
+	flex-direction: row;
+	height: $filter-height;
 }
 
 .input {
 	background-color: $gray-five;
 	border: none;
 	color: $white;
+	flex: 1;
 	font-size: 16px;
 	height: $filter-height;
+	min-width: 0;
 	padding: 10px 20px;
-	width: 100%;
 
 	&::placeholder {
 		color: $gray-two;
-	}
-}
-
-.inputHolder {
-	height: $filter-height;
-	position: relative;
-
-	svg {
-		cursor: pointer;
-		font-size: 26px;
-		line-height: $filter-height;
-		position: absolute;
-		right: 0;
-		top: 0;
 	}
 }
